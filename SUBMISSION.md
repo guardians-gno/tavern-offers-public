@@ -28,6 +28,10 @@ Play the 73-second English film, expand the application, approval, listing, fund
 
 Tavern Offers is deployed on `onyx-1` alongside Tavern Stamps, Foo NFT and Eventix. All four realms passed GPAS and matched their submitted sources at block 1732110. Foo NFT supplies the public sale in this entry. The repository also includes a local Eventix ticket resale and local trading tests for the original Guardians contract. [Live order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipts](evidence/onyx-v2-deployment.json)
 
+**Credits**
+
+Built on [Gno.land](https://gno.land/). The local collection tests use the upstream Foo NFT and Eventix examples. The English narration uses hexgrad’s Kokoro-82M v1.0 and thewh1teagle’s kokoro-onnx. [Sources, voice styles and licenses](CREDITS.md)
+
 ### Foo NFT #1 receipts
 
 | Action | Wallet role | Confirmed Onyx block |

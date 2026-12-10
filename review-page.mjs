@@ -43,6 +43,9 @@ export function filmTranscript({standalone = false} = {}) {
   return `<details class="transcript"><summary>English transcript</summary><ol>${rows.join("")}</ol></details>`;
 }
 
+export const reviewCredits = `<footer class="walk shell"><p><a href="https://gno.land/">Built on Gno.land</a></p>
+<p>English narration generated with <a href="https://huggingface.co/hexgrad/Kokoro-82M">hexgrad’s Kokoro-82M</a> and <a href="https://github.com/thewh1teagle/kokoro-onnx">kokoro-onnx</a>.</p></footer>`;
+
 export function saleWalkthrough(selectedStep) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -61,6 +64,6 @@ export function saleWalkthrough(selectedStep) {
 <dl><div><dt>Buyer at block ${sale.settlementHeight}</dt><dd><code>${sale.ownerAtSettlement}</code></dd></div>
 <div><dt>Current owner on Onyx</dt><dd><span id="current-owner" role="status">Checking the NFT ledger…</span>
 <button type="button" id="refresh-owner">Refresh owner</button></dd></div></dl>
-<a href="/?collection=foo721&amp;id=1">Open Foo NFT #1 in Tavern</a></section></main>
+<a href="/?collection=foo721&amp;id=1">Open Foo NFT #1 in Tavern</a></section></main>${reviewCredits}
 <script type="module" src="/review-film.mjs"></script><script type="module" src="/review-owner.mjs"></script></body></html>`;
 }

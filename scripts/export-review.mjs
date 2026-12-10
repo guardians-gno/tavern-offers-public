@@ -1,7 +1,7 @@
 import {randomUUID} from "node:crypto";
 import {mkdir, readFile, rename, rm, writeFile} from "node:fs/promises";
 import {fileURLToPath} from "node:url";
-import {filmTranscript, receiptList} from "../review-page.mjs";
+import {filmTranscript, receiptList, reviewCredits} from "../review-page.mjs";
 import {display} from "../web/trade.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -33,7 +33,7 @@ The film and receipts are saved in this file. Opening an original transaction on
 </section></div><section class="ownership" aria-labelledby="owner-title"><h2 id="owner-title">Ownership at settlement</h2>
 <p>The seller received ${display(sale.sellerProceedsBeforeNetworkFees)} test GNOT before network fees. The creator royalty was ${display(settlement.royalty)} test GNOT.</p>
 <dl><div><dt>Buyer at block ${sale.settlementHeight}</dt><dd><code>${sale.ownerAtSettlement}</code></dd></div></dl>
-</section></main><script>
+</section></main>${reviewCredits}<script>
 function openLinkedReceipt() {
   const step = document.getElementById(location.hash.slice(1));
   if (step instanceof HTMLDetailsElement) step.open = true;

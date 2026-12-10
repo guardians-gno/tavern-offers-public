@@ -8,6 +8,8 @@ We built Guardians, a collection of 3,333 pixel-art profile pictures on Gno.land
 
 After minting, a collector still needs a way to make an offer and an owner needs a way to accept it. We built Tavern so other Gno.land teams can bring their own collections to the same order book. Our next goal is to support more NFT realms, so their communities can trade in GNOT and verify each sale on-chain.
 
+Built on [Gno.land](https://gno.land/). See the [credits for the demo narration, collection examples and tools](CREDITS.md).
+
 ## See the Foo NFT #1 sale
 
 Two Adena wallets took Foo NFT #1 from collection application to sale on December 9, 2026. The sample owner applied, listed #1 for **0.02 test GNOT** and accepted a funded offer of **0.01 test GNOT**. The second wallet approved the collection as operator and later bought the NFT. At block **1732323**, the buyer received #1 from escrow and the seller received 0.01 test GNOT before network fees. The creator royalty was zero. [Five Onyx receipts and buyer address](SUBMISSION.md#foo-nft-1-receipts) · [Settlement transaction](https://rpc.onyx.testnets.gno.land:443/tx?hash=0xf104afa8e1c2e8d64630ef2fad0afa3d08e90e47c32d72d30b9a5443ed2b2115) · [English demo film, 1 min 13 sec](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
