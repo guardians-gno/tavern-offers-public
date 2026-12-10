@@ -53,7 +53,7 @@ Run `npm ci` and `npm run review:preview` from the checkout, then open the [Foo 
 ## Submission links and release checklist
 
 - [ ] **Release the source.** Once publication is approved, publish the standalone submission snapshot to a new repository. Keep the development repository private. Confirm CI passes on the public revision and open its README while signed out.
-- [ ] **Provide a public demo video.** Set a playback URL for the English film and play it while signed out. Keep the offline HTML instructions in the description as an additional way to review the sale. [Demo video source](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
+- [x] **Provide a demo video link.** The judge link played the revised English film to the end in a signed-out Chrome profile on December 11, 2026. Use the separately shared playback URL in the video field. [Demo video source](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
 - [ ] **Check the links in the DoraHacks preview.** Use the public repository and video URLs and the existing Onyx order book as the deployment URL. Convert any repository-relative evidence links included in the form to public URLs for the submission revision. Open the links and the five Onyx receipts while signed out. The website can stay local. [Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
 - [ ] **Submit the BUIDL after approval.** Confirm the team and deadline on the event form, submit to Gnome Tavern, and save the BUIDL URL after it appears in the event. [Submit Build](https://dorahacks.io/hackathon/gnome-tavern/build)
 
@@ -77,7 +77,7 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 | People would use or share it | Demonstrate copying an NFT widget from a collection site and opening the order in checkout. Public user adoption has yet to be demonstrated. |
 | Originality or strong use of Gno.land | Show how two NFT realms with different royalty policies share a funded order book and atomic NFT settlement. |
 | README describes purpose, usage and deployment | Follow the instructions from a clean clone, then open the deployment and sale receipt. Check the repository and video links when making them available to judges. |
-| Working demo video showing the live product | The English 1:13 film follows five Onyx receipts and the final owner on release `bf4745c`. Run the local reviewer edition and open the sale walkthrough for the film, five receipts and live owner lookup. [Preview instructions](README.md#see-the-foo-nft-1-sale) A public playback URL and signed-out playback check remain pending. |
+| Working demo video showing the live product | The English 1:13 film follows five Onyx receipts and the final owner on release `bf4745c`. Run the local reviewer edition and open the sale walkthrough for the film, five receipts and live owner lookup. [Preview instructions](README.md#see-the-foo-nft-1-sale) Signed-out playback of all 1,747 frames at normal speed was verified on December 11, 2026. |
 
 ## Repeat the checks
 
