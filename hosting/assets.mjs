@@ -19,6 +19,7 @@ for (const name of ["review-history.html","review-history.mjs","applications.htm
 if (review) {
   assets.set("foo721-adena-sale-onyx-v2.json", "evidence/foo721-adena-sale-onyx-v2.json");
   assets.set("review.css", "web/review.css");
+  assets.set("review-film.mjs", "web/review-film.mjs");
   assets.set("review-owner.mjs", "web/review-owner.mjs");
   assets.set("review-film.mp4", "evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4");
 }

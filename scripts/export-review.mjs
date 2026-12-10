@@ -1,16 +1,17 @@
 import {randomUUID} from "node:crypto";
 import {mkdir, readFile, rename, rm, writeFile} from "node:fs/promises";
 import {fileURLToPath} from "node:url";
-import {receiptList} from "../review-page.mjs";
+import {filmTranscript, receiptList} from "../review-page.mjs";
 import {display} from "../web/trade.mjs";
 
 const root = new URL("../", import.meta.url);
 const evidenceName = "foo721-adena-sale-onyx-v2.json";
-const [marketStyle, reviewStyle, film, evidence] = await Promise.all([
+const [marketStyle, reviewStyle, film, evidence, filmControls] = await Promise.all([
   readFile(new URL("web/market.css", root), "utf8"),
   readFile(new URL("web/review.css", root), "utf8"),
   readFile(new URL("evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4", root)),
-  readFile(new URL("evidence/" + evidenceName, root))
+  readFile(new URL("evidence/" + evidenceName, root)),
+  readFile(new URL("web/review-film.mjs", root), "utf8")
 ]);
 const sale = JSON.parse(evidence);
 const settlement = sale.receipts.find(receipt => receipt.method === "Accept");
@@ -24,8 +25,8 @@ const html = `<!doctype html>
 <p class="lead">Two Adena wallets took Foo NFT #1 from collection review to sale on December 9, 2026.
 The film and receipts are saved in this file. Opening an original transaction on Onyx requires internet access.</p>
 <div class="spread"><section aria-labelledby="film-title"><h2 id="film-title">Sale walkthrough</h2>
-<video controls playsinline preload="metadata" aria-label="Foo NFT sale with English narration and captions" src="data:video/mp4;base64,${film.toString("base64")}"></video>
-<p class="film-note">English · 1 min 13 sec</p></section>
+<video id="review-video" tabindex="-1" controls playsinline preload="metadata" aria-label="Foo NFT sale with English narration and captions" src="data:video/mp4;base64,${film.toString("base64")}"></video>
+<p class="film-note">English · 1 min 13 sec</p>${filmTranscript({standalone:true})}</section>
 <section aria-labelledby="receipts-title"><h2 id="receipts-title">Transaction receipts</h2>
 <ol>${receiptList(undefined, {standalone:true})}</ol>
 <a download="${evidenceName}" href="data:application/json;base64,${evidence.toString("base64")}">Download all five receipts (JSON)</a>
@@ -39,6 +40,7 @@ function openLinkedReceipt() {
 }
 addEventListener("hashchange", openLinkedReceipt);
 openLinkedReceipt();
+${filmControls}
 </script></body></html>`;
 
 const directory = new URL("build/", root);

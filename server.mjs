@@ -65,6 +65,7 @@ const webFiles=new Map([["/","index.html"],["/widget","index.html"],["/widget.mj
 for (const file of ["market.html","market.mjs","guardian-browser.mjs","item-view.mjs","analytics.mjs","market.css"]) webFiles.set("/"+file,file);
 if (demoFile) {
   webFiles.set("/review.css", "review.css");
+  webFiles.set("/review-film.mjs", "review-film.mjs");
   webFiles.set("/review-owner.mjs", "review-owner.mjs");
 }
 if(partners || collectionReviewer(config)){

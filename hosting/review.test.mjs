@@ -38,7 +38,8 @@ test("the review landing page exposes the recorded buyer and the exact downloada
 
 test("each shared link opens its matching signed receipt without a wallet or JavaScript", async () => {
   const html = await page("/review");
-  const links = [...html.matchAll(/href="(\/review\?step=[^"]+)"/g)].map(match => match[1]);
+  const receipts = html.slice(html.indexOf('<h2 id="receipts-title"'));
+  const links = [...receipts.matchAll(/href="(\/review\?step=[^"]+)"/g)].map(match => match[1]);
   assert.equal(links.length, 5);
   assert.equal(sale.receipts.length, links.length);
   for (const [index, link] of links.entries()) {
@@ -53,6 +54,22 @@ test("each shared link opens its matching signed receipt without a wallet or Jav
   for (const path of ["/review", "/review?step=unknown"]) {
     assert.doesNotMatch(await page(path), /<details[^>]* open>/);
   }
+});
+
+function checkTranscript(html, standalone) {
+  const [, transcript] = html.match(/<details class="transcript">([\s\S]*?)<\/details>/);
+  const scenes = [...transcript.matchAll(/data-film-seconds="([^"]+)"/g)].map(match => Number(match[1]));
+  assert.deepEqual(scenes, [0, 9.834, 17.209, 27.292, 34.084, 43.167, 53.334, 62.584]);
+  const links = [...transcript.matchAll(/href="([^"]*#step-[^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(links, sale.receipts.map(({method}) =>
+    standalone ? "#step-" + method : `/review?step=${method}#step-${method}`));
+}
+
+test("the transcript connects the eight film chapters to their five signed receipts", async () => {
+  const html = await page("/review");
+  checkTranscript(html, false);
+  assert.ok(html.includes('src="/review-film.mjs"'));
+  assert.match(await page("/review-film.mjs"), /film.currentTime/);
 });
 
 test("the packaged walkthrough serves the original video bytes when seeking", async () => {
@@ -71,6 +88,7 @@ test("the standalone file embeds the original film, receipt download and settlem
   execFileSync(process.execPath, ["scripts/export-review.mjs"], {cwd:root});
   const html = await readFile(new URL("build/Tavern-Offers-Foo-NFT-1.html", root), "utf8");
   const film = await readFile(new URL("evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4", root));
+  checkTranscript(html, true);
   const [, videoBytes] = html.match(/src="data:video\/mp4;base64,([^"]+)"/);
   const [, jsonBytes] = html.match(/download="foo721-adena-sale-onyx-v2.json" href="data:application\/json;base64,([^"]+)"/);
   assert.deepEqual(Buffer.from(videoBytes, "base64"), film);

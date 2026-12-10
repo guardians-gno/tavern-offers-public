@@ -13,6 +13,8 @@ main.walk a { color: var(--gold); text-decoration: underline; text-underline-off
 .walk ol { margin: 0 0 14px; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
 .walk li { border-bottom: 1px solid var(--rule); }
 .walk summary { padding: 13px 0; cursor: pointer; font-weight: 600; }
+.transcript li { padding-block: 10px; }
+.transcript strong { margin-inline-start: .5em; }
 .walk summary::marker { color: var(--gold); }
 .walk details[open] { padding-bottom: 15px; }
 .walk details p { margin-bottom: 8px; color: var(--paper); }

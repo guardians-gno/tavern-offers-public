@@ -29,6 +29,8 @@ Open the [Foo NFT #1 review screen](http://127.0.0.1:5391/review) to watch the f
 
 The JSON download contains the signed call details, transaction hashes, amounts and final transfer. It matches the evidence file in this checkout. [Download all five receipts (JSON)](http://127.0.0.1:5391/foo721-adena-sale-onyx-v2.json) · [Evidence file in this repository](evidence/foo721-adena-sale-onyx-v2.json)
 
+Expand **English transcript** to read all eight scenes. Select a timestamp to move the player to that scene, or open its transaction receipt. The transcript also works in the offline file.
+
 **Link to this step** reopens an individual receipt. The settlement receipt preserves the buyer at block 1732323. **Refresh owner** queries the latest owner on Onyx. The film and recorded sale remain available if that lookup fails. Run `npm run review:test` to check the five step links, the downloaded bytes and video seeking. [Submission links and remaining checks](SUBMISSION.md#submission-links-and-release-checklist)
 
 ## Onyx v2 deployment

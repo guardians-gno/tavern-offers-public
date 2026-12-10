@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Tavern Offers",
+    "seconds": 0,
+    "text": "Let's follow one NFT from its owner to a new buyer. Two wallets sign the trade on Tavern, and we can check every step on Onyx."
+  },
+  {
+    "title": "Collection review",
+    "seconds": 9.834,
+    "text": "Here's where it starts. Foo NFT has one collection review. This timeline connects that review to the sale."
+  },
+  {
+    "title": "Application",
+    "seconds": 17.209,
+    "text": "First, the owner applies to trade on Tavern and sends in Foo NFT number one as the sample. The receipt shows who applied and which contract they used.",
+    "receipt": "ApplyCollection"
+  },
+  {
+    "title": "Approval",
+    "seconds": 27.292,
+    "text": "The operator checks the application and approves it. Now the owner can list the NFT.",
+    "receipt": "ApproveRevision"
+  },
+  {
+    "title": "Listing",
+    "seconds": 34.084,
+    "text": "The seller asks for 0.02 test GNOT. While they wait for a buyer, the NFT stays in escrow.",
+    "receipt": "List"
+  },
+  {
+    "title": "Funded offer",
+    "seconds": 43.167,
+    "text": "The buyer offers half the asking price. That's 0.01 test GNOT. The funds are already in escrow, so the seller can accept right away.",
+    "receipt": "Bid"
+  },
+  {
+    "title": "Settlement",
+    "seconds": 53.334,
+    "text": "The seller accepts. In one transaction, the NFT goes to the buyer and the seller gets paid. There's no creator royalty on this sale.",
+    "receipt": "Accept"
+  },
+  {
+    "title": "Ownership",
+    "seconds": 62.584,
+    "text": "Now look at the owner on the NFT itself. It's the same wallet we saw on the receipt. The offer is closed, and the sale is complete."
+  }
+]

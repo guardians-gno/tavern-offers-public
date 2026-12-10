@@ -22,7 +22,7 @@ Our demo follows Foo NFT #1 on Onyx from its first application to settlement. Tw
 
 From the repository root, use Node.js 22.13 or later with npm and run `npm run review:export`. This command works from a fresh checkout without installing dependencies. Double-click `build/Tavern-Offers-Foo-NFT-1.html` to open it in a browser. You can copy that single file to another computer.
 
-Play the 73-second English film, expand the application, approval, listing, funded offer and acceptance receipts, or choose **Download all five receipts (JSON)**. All three actions work offline. The file records the buyer at settlement block 1732323. Opening an original Onyx transaction or checking the current owner in the live preview requires internet access.
+Play the 73-second English film, expand the application, approval, listing, funded offer and acceptance receipts, or choose **Download all five receipts (JSON)**. The English transcript includes timestamps for all eight scenes and links each trading or review step to its receipt. These features work offline. The file records the buyer at settlement block 1732323. Opening an original Onyx transaction or checking the current owner in the live preview requires internet access.
 
 **Testnet deployment**
 
