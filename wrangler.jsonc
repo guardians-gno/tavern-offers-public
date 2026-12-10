@@ -1,0 +1,53 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tavern-offers-onyx",
+  "main": "hosting/worker.mjs",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "durable_objects": {"bindings": [{"name":"RECEIPT_ARCHIVE","class_name":"ReceiptArchive"}]},
+  "migrations": [{"tag":"v1-receipt-archive","new_sqlite_classes":["ReceiptArchive"]}],
+  "build": {
+    "command": "node hosting/assets.mjs",
+    "watch_dir": [
+      "web",
+      "hosting",
+      "activity.mjs",
+      "local-history.mjs",
+      "market-api.mjs",
+      "mainnet-guardians.mjs",
+      "catalog.mjs",
+      "assets",
+      "rpc.mjs",
+      "releases/onyx-v1/network.mjs"
+    ]
+  },
+  "env": {
+    "review": {
+      "name": "tavern-offers-review",
+      "vars": {
+        "TAVERN_REVIEW_EDITION": "1",
+        "TAVERN_ONYX_RELEASE": "v2",
+        "TAVERN_HISTORY_START_HEIGHT": "1732061"
+      },
+      "durable_objects": {"bindings": [{"name":"RECEIPT_ARCHIVE","class_name":"ReceiptArchive"}]},
+      "build": {
+        "command": "node hosting/assets.mjs --review",
+        "watch_dir": ["hosting", "web", "review-page.mjs", "video-range.mjs", "market-api.mjs", "candidate-history.mjs", "evidence"]
+      },
+      "assets": {
+        "directory": "build/review-assets", "binding": "ASSETS", "run_worker_first": true,
+        "html_handling": "none", "not_found_handling": "none"
+      }
+    }
+  },
+  "assets": {
+    "directory": "build/worker-assets",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

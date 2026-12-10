@@ -1,0 +1,213 @@
+{
+  "chain": "onyx-1",
+  "walletInterface": "Adena Chrome extension",
+  "collection": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+  "orderBook": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+  "tokenId": "1",
+  "units": "ugnot",
+  "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+  "buyer": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+  "reviewOperator": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+  "sellerProceedsBeforeNetworkFees": "10000",
+  "receipts": [
+    {
+      "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+      "revision": "1",
+      "stage": "Submitted",
+      "actor": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "method": "ApplyCollection",
+      "contract": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "hash": "fc92b715d50a2cd3b72ac7b3394e7270f132f39063663391d359d28e0c16bd36",
+      "height": 1732272,
+      "time": "2026-12-09T09:59:21.640505425Z",
+      "messageIndex": 0,
+      "team": "Tavern Foo NFT Demo",
+      "sample": "1",
+      "calls": [
+        {
+          "messageIndex": 0,
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "ApplyCollection",
+          "args": [
+            "Tavern Foo NFT Demo",
+            "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+            "1"
+          ]
+        }
+      ],
+      "rpcReceipt": "https://rpc.onyx.testnets.gno.land:443/tx?hash=0xfc92b715d50a2cd3b72ac7b3394e7270f132f39063663391d359d28e0c16bd36"
+    },
+    {
+      "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+      "revision": "1",
+      "stage": "Approved",
+      "actor": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "method": "ApproveRevision",
+      "contract": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "hash": "5f7ca0a8508e981ffe794e0d671b9fb6110a6aec68fde7661432f49370f34400",
+      "height": 1732285,
+      "time": "2026-12-09T10:00:27.939319163Z",
+      "messageIndex": 0,
+      "sample": "1",
+      "calls": [
+        {
+          "messageIndex": 0,
+          "caller": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "ApproveRevision",
+          "args": [
+            "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+            "1"
+          ]
+        }
+      ],
+      "rpcReceipt": "https://rpc.onyx.testnets.gno.land:443/tx?hash=0x5f7ca0a8508e981ffe794e0d671b9fb6110a6aec68fde7661432f49370f34400"
+    },
+    {
+      "hash": "c43844ade6cafb8a669b0376529904cd49476ea991324f08d580ba89188c91fa",
+      "height": 1732301,
+      "time": "2026-12-09T10:01:21.750499084Z",
+      "callIndex": 2,
+      "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+      "sample": "1",
+      "method": "List",
+      "stage": "Listed",
+      "actor": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "contract": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "amount": "20000",
+      "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "transfer": {
+        "from": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+        "to": "g1n7w09k022r0nqpkuy9d7tj42u4w20l6pzk7vp2",
+        "tokenId": "1"
+      },
+      "calls": [
+        {
+          "messageIndex": 0,
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Prepare",
+          "args": [
+            "foo721",
+            "1"
+          ]
+        },
+        {
+          "messageIndex": 1,
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+          "func": "TransferFrom",
+          "args": [
+            "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+            "g1n7w09k022r0nqpkuy9d7tj42u4w20l6pzk7vp2",
+            "1"
+          ]
+        },
+        {
+          "messageIndex": 2,
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "List",
+          "args": [
+            "foo721",
+            "1",
+            "20000"
+          ]
+        }
+      ],
+      "rpcReceipt": "https://rpc.onyx.testnets.gno.land:443/tx?hash=0xc43844ade6cafb8a669b0376529904cd49476ea991324f08d580ba89188c91fa"
+    },
+    {
+      "hash": "daee1460bb9b3c4685faef5e65493d585056d7a8d01a78c084a058fc1930f6ca",
+      "height": 1732310,
+      "time": "2026-12-09T10:01:56.227718325Z",
+      "callIndex": 0,
+      "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+      "sample": "1",
+      "method": "Bid",
+      "stage": "Offer placed",
+      "actor": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "contract": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "amount": "10000",
+      "buyer": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "calls": [
+        {
+          "messageIndex": 0,
+          "caller": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+          "send": "10000ugnot",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Bid",
+          "args": [
+            "foo721",
+            "1",
+            "10000",
+            "0"
+          ]
+        }
+      ],
+      "rpcReceipt": "https://rpc.onyx.testnets.gno.land:443/tx?hash=0xdaee1460bb9b3c4685faef5e65493d585056d7a8d01a78c084a058fc1930f6ca"
+    },
+    {
+      "hash": "f104afa8e1c2e8d64630ef2fad0afa3d08e90e47c32d72d30b9a5443ed2b2115",
+      "height": 1732323,
+      "time": "2026-12-09T10:02:44.017797503Z",
+      "callIndex": 0,
+      "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+      "sample": "1",
+      "method": "Accept",
+      "stage": "Offer accepted",
+      "actor": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "contract": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "buyer": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "amount": "10000",
+      "royalty": "0",
+      "transfer": {
+        "tokenId": "1",
+        "from": "g1n7w09k022r0nqpkuy9d7tj42u4w20l6pzk7vp2",
+        "to": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd"
+      },
+      "calls": [
+        {
+          "messageIndex": 0,
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Accept",
+          "args": [
+            "foo721",
+            "1",
+            "3",
+            "10000"
+          ]
+        }
+      ],
+      "rpcReceipt": "https://rpc.onyx.testnets.gno.land:443/tx?hash=0xf104afa8e1c2e8d64630ef2fad0afa3d08e90e47c32d72d30b9a5443ed2b2115"
+    }
+  ],
+  "settlementHeight": 1732323,
+  "ownerAtSettlement": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+  "ownershipCheck": {
+    "observedFromHeight": "1732370",
+    "observedThroughHeight": "1732371",
+    "observedOwner": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+    "marketState": {
+      "owner": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "seller": "",
+      "price": "0",
+      "listNonce": "0",
+      "buyer": "",
+      "bid": "0",
+      "bidNonce": "4",
+      "royalty": "0",
+      "escrow": "g1n7w09k022r0nqpkuy9d7tj42u4w20l6pzk7vp2",
+      "listFee": "0"
+    }
+  }
+}

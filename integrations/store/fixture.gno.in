@@ -1,0 +1,18 @@
+// Installed only in the disposable store rehearsal. Mirrors a selected public token
+// without reminting thousands of unrelated tokens. Never included in release sources.
+package guardians
+
+import "gno.land/p/nt/grc721/v0"
+
+func SeedLocalStoreItem(cur realm, id, uri string) {
+	const merchant address = "LOCAL_MERCHANT"
+	if !cur.Previous().IsUserCall() || cur.Previous().Address() != merchant {
+		panic("fixture: local merchant required")
+	}
+	if err := ledger.Mint(merchant, grc721.TokenID(id)); err != nil {
+		panic(err)
+	}
+	if err := metadataLedger.SetTokenURI(grc721.TokenID(id), uri); err != nil {
+		panic(err)
+	}
+}

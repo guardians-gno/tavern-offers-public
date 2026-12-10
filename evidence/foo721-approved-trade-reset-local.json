@@ -1,0 +1,58 @@
+{
+  "chain": "tavern-partners-local",
+  "session": "931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74",
+  "path": "gno.land/r/demo/foo721",
+  "revision": "1",
+  "sample": "1",
+  "seller": "g1evx2hxekdtjjrsdsau9u5zveg09rw30mklcwuw",
+  "buyer": "g1n07fjyqglpn6yqsjs9hjseeplseran8yj0jfky",
+  "escrow": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+  "application": "9c00e590074190653ec730dd4fa80f278bd71ca252dfa7175905ef41add28cde",
+  "approval": "178b5416f32a418892bf0827bf1ede681e941b691c75e77f6a0d31ee0c20c57a",
+  "listing": "c062a85751c5a8260e34527b36656affe70fc50ce34d31d986dc97dfff95171e",
+  "offer": "f22432a0a9b70130796dca675158b32ce586a0c466d2c016590281ad3b34851d",
+  "sale": "a6bf972c1df542edf18ce5fb3c52e2e0d84bd5beab0fe32e69890a8894947126",
+  "settlementHeight": "360",
+  "ownerAtSettlement": "g1n07fjyqglpn6yqsjs9hjseeplseran8yj0jfky",
+  "askUgnot": "20000",
+  "grossUgnot": "10000",
+  "royaltyUgnot": "0",
+  "ledgerTransfer": {
+    "token": "gno.land/r/demo/foo721.FNFT.0000000",
+    "from": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+    "to": "g1n07fjyqglpn6yqsjs9hjseeplseran8yj0jfky",
+    "tokenId": "1"
+  },
+  "approvalHeight": 354,
+  "links": {
+    "approval": "/collections/history?path=gno.land%2Fr%2Fdemo%2Ffoo721&revision=1&session=931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74&tx=178b5416f32a418892bf0827bf1ede681e941b691c75e77f6a0d31ee0c20c57a&stage=Approved",
+    "List": "/collections/history?path=gno.land%2Fr%2Fdemo%2Ffoo721&revision=1&session=931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74&call=2&trade=c062a85751c5a8260e34527b36656affe70fc50ce34d31d986dc97dfff95171e",
+    "Bid": "/collections/history?path=gno.land%2Fr%2Fdemo%2Ffoo721&revision=1&session=931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74&call=0&trade=f22432a0a9b70130796dca675158b32ce586a0c466d2c016590281ad3b34851d",
+    "Accept": "/collections/history?path=gno.land%2Fr%2Fdemo%2Ffoo721&revision=1&session=931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74&call=0&trade=a6bf972c1df542edf18ce5fb3c52e2e0d84bd5beab0fe32e69890a8894947126"
+  },
+  "archivedAfterReset": {
+    "newSession": "0fa0c7f7ea24bcbef30cd19551ad95ccea31404ddd6140ec18abc95a1f8b141c",
+    "verifiedReceipts": [
+      {
+        "stage": "Listed",
+        "height": 356,
+        "hash": "c062a85751c5a8260e34527b36656affe70fc50ce34d31d986dc97dfff95171e"
+      },
+      {
+        "stage": "Offer placed",
+        "height": 358,
+        "hash": "f22432a0a9b70130796dca675158b32ce586a0c466d2c016590281ad3b34851d"
+      },
+      {
+        "stage": "Offer accepted",
+        "height": 360,
+        "hash": "a6bf972c1df542edf18ce5fb3c52e2e0d84bd5beab0fe32e69890a8894947126"
+      }
+    ],
+    "transfer": {
+      "tokenId": "1",
+      "from": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+      "to": "g1n07fjyqglpn6yqsjs9hjseeplseran8yj0jfky"
+    }
+  }
+}

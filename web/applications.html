@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collection applications · Tavern</title><link rel="stylesheet" href="/market.css">
+<style>
+.application-shell{max-width:920px;margin:48px auto;padding:0 20px}.application-shell h1{font:700 clamp(24px,4vw,32px)/1.25 var(--display)}
+.application-shell h2{font-size:20px}.application-shell form{max-width:620px;display:grid;gap:16px}
+.application-shell label{display:grid;gap:5px}.application-shell input{min-width:0;width:100%}.application-shell button{justify-self:start}
+.application-shell section{margin-top:36px;border-top:1px solid var(--rule);padding-top:16px}
+.application-shell li{padding:14px 0;display:grid;gap:4px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.application-shell ul{padding:0}
+.application-shell .inline-link{text-decoration:underline;color:var(--gold)}#wallet-address,#notice,#review-output,#review-notice{overflow-wrap:anywhere}
+.review-panel{max-width:740px}.review-panel details{padding:12px 0}.review-panel summary{cursor:pointer}.review-panel dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px}.review-panel dd{white-space:pre-wrap;margin:0;overflow-wrap:anywhere}.review-panel dt{color:var(--muted)}.review-panel label{max-width:440px;margin:12px 0}.review-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.review-panel textarea{width:100%;min-height:6em;padding:10px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule)}
+.application-shell [hidden]{display:none!important}#wallet-state{overflow-wrap:anywhere}.wallet-actions{display:flex;flex-wrap:wrap;gap:8px}
+</style></head><body>
+<header class="masthead"><nav class="shell top" aria-label="Tavern navigation"><a href="/">Tavern Market</a><span id="network-name"></span></nav></header>
+<main class="application-shell" inert><h1>Collection applications</h1>
+<p id="intro">Submit a Gno NFT realm for compatibility review. Your local wallet signs the application.</p>
+<div id="wallet-controls" hidden><p id="wallet-state" role="status"></p><div class="wallet-actions"><button id="connect" type="button">Connect Adena</button><button id="reload" type="button">Refresh registry</button></div></div>
+<form id="application">
+<label>Team name<input name="team" maxlength="64" required autocomplete="organization"></label>
+<label>Collection realm<input name="path" maxlength="160" placeholder="gno.land/r/team/collection" required spellcheck="false"></label>
+<label>Sample token ID<input name="sample" inputmode="numeric" maxlength="9" pattern="0|[1-9][0-9]{0,8}" required></label>
+<label>Local signing wallet<select name="role"><option value="seller">Seller</option><option value="buyer">Buyer</option></select></label>
+<small id="wallet-address"></small><button class="primary" type="submit">Sign local application</button></form>
+<p id="notice" role="status"></p>
+<section id="examples"><h2>Try the reference collection</h2><p>Foo NFT is the upstream GRC-721 example. Its local adapter checks token ownership and supports escrow transfers with zero creator royalty. The seller holds token #1 when this chain starts.</p>
+<button id="example" type="button">Use Foo NFT details</button> <button id="eventix-example" type="button">Use Eventix details</button><p>Eventix uses its original ticket ledger with a local resale extension for tickets to event 1. Both example collections require operator approval.</p></section>
+<section id="queue"><h2>Current applications</h2><p id="empty">Loading applications…</p><ul id="requests"></ul></section>
+<section id="past-applications" aria-labelledby="past-title"><h2 id="past-title">Archived applications</h2>
+<p id="archive-status" role="status">Loading previous local chains…</p><ul id="past-list"></ul><button id="more-archives" hidden>Show more</button></section>
+<section id="review-panel" class="review-panel" hidden aria-labelledby="review-title"><h2 id="review-title" tabindex="-1">Application review</h2>
+<p><a id="review-history" class="inline-link" hidden>Review history and receipts</a></p>
+<div id="review-output"></div><form id="approval" hidden>
+<label>Decision<select name="decision"><option value="approve">Approve for trading</option><option value="reject">Reject and request changes</option></select></label>
+<label id="reason-field" hidden>Reason for rejection (384 bytes max)<textarea name="reason" maxlength="384" placeholder="Describe what the team needs to change."></textarea></label>
+<label>Local operator key<input name="key" type="password" required maxlength="64" autocomplete="off"></label>
+<small>Use the key from the partner server terminal. The operator wallet signs this decision.</small>
+<div class="review-actions"><button class="primary">Approve collection</button></div></form>
+<form id="revision-form" hidden>
+<h3>Revise your application</h3>
+<label>Team name<input name="team" required maxlength="64"></label>
+<label>Sample token ID<input name="sample" required maxlength="9" pattern="0|[1-9][0-9]{0,8}" inputmode="numeric"></label>
+<label>What changed? (384 bytes max)<textarea name="response" required maxlength="384" placeholder="Explain how you addressed the review."></textarea></label>
+<small id="revision-signer"></small><button class="primary">Sign and request another review</button>
+</form>
+<p id="review-notice" role="status"></p></section></main>
+<script type="module" src="/applications.mjs"></script></body></html>

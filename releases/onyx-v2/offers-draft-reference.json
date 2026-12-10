@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "4dc4149d582ef2ca3aa34b688aa0ef310d14a8cb",
+  "chainId": "onyx-1",
+  "snapshotHeight": "1706826",
+  "accountNumber": "1985",
+  "sequence": "3",
+  "publicKey": "gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pq0vpyy93js6w56adwgtsqagvt8ek7njrqladc2cf6kk0eahlgfcfvqx5fn5",
+  "gasWanted": "150000000",
+  "fee": "150000ugnot",
+  "maxDeposit": "20000000ugnot",
+  "manifestSha256": "afa132ea066249613f7e330a1df94ef79b661d356d5f96b64df9140adefe26d4",
+  "unsignedFileSha256": "5dcf86c36f9af72fbffd8435f945b0870ae732a32b4ca17bf97e7bf4d8944eea",
+  "historicalSignBytesSha256": "ae2e494f4d7f5b68c3552dba5557baed5599c5efd859e1ee4e8f44c9c7c1d151"
+}

@@ -1,0 +1,63 @@
+{
+  "chain": "tavern-guardians-local",
+  "environment": "Disposable local chain with a seeded owner and artwork URI",
+  "collectionRealm": "gno.land/r/g1nmqhha0ua730vejxqhrelldm4pga5j5ptle5ea/guardians",
+  "orderBookRealm": "gno.land/r/tavern_offers",
+  "tokenId": "1",
+  "artworkEdition": "1067",
+  "offer": {
+    "height": "659",
+    "hash": "93857d8e722b60be8632cdc8dbd4ff7f7e75201c0eb83694c5ee5e725e15c127",
+    "amount": "10000ugnot"
+  },
+  "acceptance": {
+    "status": "confirmed",
+    "height": "661",
+    "hash": "192c04f3ce0f91ba768bd989e23232b59909a4cf4f07a6ec7190beeb479b0564",
+    "sales": [
+      {
+        "collection": "guardians",
+        "token": "1",
+        "buyer": "g10c67shtkc0dsxx5xx920qghqwegce7cz2l8hhf",
+        "seller": "g1llcmn0acvjj0eym04rgmeej2yjsfzuz895d579",
+        "gross": "10000",
+        "royalty": "400"
+      }
+    ]
+  },
+  "escrow": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+  "treasury": "g1lp547ww848djw0ammpqswegg7tc6xczqqtx07n",
+  "paymentsFromEscrow": [
+    {
+      "to": "g1lp547ww848djw0ammpqswegg7tc6xczqqtx07n",
+      "amount": "400ugnot"
+    },
+    {
+      "to": "g1llcmn0acvjj0eym04rgmeej2yjsfzuz895d579",
+      "amount": "9600ugnot"
+    }
+  ],
+  "ownerBefore": "g1llcmn0acvjj0eym04rgmeej2yjsfzuz895d579",
+  "ownerAfter": "g10c67shtkc0dsxx5xx920qghqwegce7cz2l8hhf",
+  "openOfferAfter": "0ugnot",
+  "balances": {
+    "beforeOffer": {
+      "buyer": "10000000000ugnot",
+      "seller": "10000000000ugnot",
+      "treasury": "0ugnot",
+      "escrow": "0ugnot"
+    },
+    "afterOffer": {
+      "buyer": "9999736400ugnot",
+      "seller": "10000000000ugnot",
+      "treasury": "0ugnot",
+      "escrow": "10000ugnot"
+    },
+    "afterAcceptance": {
+      "buyer": "9999736400ugnot",
+      "seller": "9999864400ugnot",
+      "treasury": "400ugnot",
+      "escrow": "0ugnot"
+    }
+  }
+}

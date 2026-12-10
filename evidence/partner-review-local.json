@@ -1,0 +1,44 @@
+{
+  "upstreamCommit": "9c8eb132e483d6fd324d92c193e629ad65a98a37",
+  "eventixLocalExtension": "integrations/partners/eventix/resale.gno",
+  "eventixLedgerToken": "event_1_ticket_1",
+  "listingUgnot": "20000",
+  "runs": [
+    {
+      "chain": "tavern-partners-local",
+      "collection": "gno.land/r/demo/foo721",
+      "id": "1",
+      "seller": "g1p0e3u5nc2ks75rqy2ycxsfkzep3lysrnqlc7wk",
+      "buyer": "g17htkxf6a39kq35szfhgtlf7kq94kp4mvxwsh5m",
+      "operator": "g1s7xc7vc57ptks0hurx3n84tcjlerhcy9mzauqp",
+      "application": "41b6d09a6c651dc9e349b507e53fed183be552129ce82e32e9a36d5d3b194fe7",
+      "approval": "a95f306391c07c2fee84ba77b9f20d94728f206a554e75d072a0b30dc1234dce",
+      "listing": "c2366e1282dac56f28222633f7accc237d3ecbdb4e7e21e6deb81abdad7ce0f4",
+      "offer": "a86ec255ace2ef0c42234b107cc4ead2016b77de398be19e6bb49af6e011af03",
+      "sale": "50c1f1aeb6f85078096bac7c20bafea954b4de0648576a0b34eb3444d81862ff",
+      "height": "76",
+      "grossUgnot": "10000",
+      "royaltyUgnot": "0",
+      "ownerAfterSale": "g17htkxf6a39kq35szfhgtlf7kq94kp4mvxwsh5m",
+      "receipt": "http://127.0.0.1:5334/?collection=foo721&id=1&tx=50c1f1aeb6f85078096bac7c20bafea954b4de0648576a0b34eb3444d81862ff#history"
+    },
+    {
+      "chain": "tavern-partners-local",
+      "collection": "gno.land/r/jjoptimist/eventix",
+      "id": "1",
+      "seller": "g1p0e3u5nc2ks75rqy2ycxsfkzep3lysrnqlc7wk",
+      "buyer": "g17htkxf6a39kq35szfhgtlf7kq94kp4mvxwsh5m",
+      "operator": "g1s7xc7vc57ptks0hurx3n84tcjlerhcy9mzauqp",
+      "application": "b7f575a3f6ee21ab0ce5a798758fd2449095cd0e98419fcb701feaa974c8f564",
+      "approval": "3ffa26902220805062107efe0b684a4832eb39312635006ea113bca293b18870",
+      "listing": "a4e090e84eb0444c161c3ba2ed1165265344ab0e03afd502f00025a654b65c3b",
+      "offer": "c38267f185bce802f6efd17032cc3c63ac05b87cbd61947e542efc04cadb1faf",
+      "sale": "aeb377e25b027bf05f58b11c978f49be9baa761a81ef6558986eb6aa0e33aa47",
+      "height": "92",
+      "grossUgnot": "10000",
+      "royaltyUgnot": "0",
+      "ownerAfterSale": "g17htkxf6a39kq35szfhgtlf7kq94kp4mvxwsh5m",
+      "receipt": "http://127.0.0.1:5334/?collection=eventix&id=1&tx=aeb377e25b027bf05f58b11c978f49be9baa761a81ef6558986eb6aa0e33aa47#history"
+    }
+  ]
+}

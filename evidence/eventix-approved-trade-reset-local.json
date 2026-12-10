@@ -1,0 +1,51 @@
+{
+  "chain": "tavern-partners-local",
+  "session": "c4fb1f36a9de0cde0c169f616deefede00db1930e2c8eafd7bc769995ab443a9",
+  "path": "gno.land/r/jjoptimist/eventix",
+  "revision": "1",
+  "sample": "1",
+  "seller": "g1yc2zmd7kcga2axzvuwah549d5f07k6dflj8s86",
+  "buyer": "g18vehkm6hxgeuehk3lp629sp8vquxvc7pq5m56c",
+  "escrow": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+  "approval": "a901cefc82633b3a46518aec87878881ae331495b2af1f984b3b87a4590df2c2",
+  "listing": "bd27ea997babc113695a5383f993ecdfe10b7cdc6ed83ff8b69ec9743c6526c2",
+  "offer": "1f6530883421f7f5f4602bd65aaff96eed2aba49379efda7a6e4ef0ee7b25cf9",
+  "sale": "5ba26abb80fa8b9149ad5a33833131498916119d7de71485c1138cec5b6485b3",
+  "settlementHeight": "409",
+  "ownerAtSettlement": "g18vehkm6hxgeuehk3lp629sp8vquxvc7pq5m56c",
+  "askUgnot": "20000",
+  "grossUgnot": "10000",
+  "royaltyUgnot": "0",
+  "links": {
+    "approval": "/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=c4fb1f36a9de0cde0c169f616deefede00db1930e2c8eafd7bc769995ab443a9&revision=1&tx=a901cefc82633b3a46518aec87878881ae331495b2af1f984b3b87a4590df2c2&stage=Approved",
+    "List": "/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=c4fb1f36a9de0cde0c169f616deefede00db1930e2c8eafd7bc769995ab443a9&revision=1&trade=bd27ea997babc113695a5383f993ecdfe10b7cdc6ed83ff8b69ec9743c6526c2&call=2",
+    "Bid": "/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=c4fb1f36a9de0cde0c169f616deefede00db1930e2c8eafd7bc769995ab443a9&revision=1&trade=1f6530883421f7f5f4602bd65aaff96eed2aba49379efda7a6e4ef0ee7b25cf9&call=0",
+    "Accept": "/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=c4fb1f36a9de0cde0c169f616deefede00db1930e2c8eafd7bc769995ab443a9&revision=1&trade=5ba26abb80fa8b9149ad5a33833131498916119d7de71485c1138cec5b6485b3&call=0"
+  },
+  "archivedAfterReset": {
+    "newSession": "931a9a689c20bf27493d852e90c19322b12e22dad53e2338125878bcd97a6b74",
+    "liveApplications": 0,
+    "verifiedReceipts": [
+      {
+        "stage": "Listed",
+        "height": 405,
+        "hash": "bd27ea997babc113695a5383f993ecdfe10b7cdc6ed83ff8b69ec9743c6526c2"
+      },
+      {
+        "stage": "Offer placed",
+        "height": 407,
+        "hash": "1f6530883421f7f5f4602bd65aaff96eed2aba49379efda7a6e4ef0ee7b25cf9"
+      },
+      {
+        "stage": "Offer accepted",
+        "height": 409,
+        "hash": "5ba26abb80fa8b9149ad5a33833131498916119d7de71485c1138cec5b6485b3"
+      }
+    ],
+    "transfer": {
+      "tokenId": "event_1_ticket_1",
+      "from": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+      "to": "g18vehkm6hxgeuehk3lp629sp8vquxvc7pq5m56c"
+    }
+  }
+}

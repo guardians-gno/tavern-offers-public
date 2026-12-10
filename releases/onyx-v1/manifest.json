@@ -1,0 +1,28 @@
+{
+  "chain": "onyx-1",
+  "endpoint": "https://rpc.onyx.testnets.gno.land:443",
+  "address": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+  "release": "v1.8.0-rc.1",
+  "realms": {
+    "guardians": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians",
+    "stamps": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps",
+    "book": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers"
+  },
+  "files": {
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/allowlist.gno": "7e578b8479666ff4b70c011a7e86cd6d8eeda54d7f8118639b46b62314af24ba",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/extensions.gno": "f444aef6d3de42b3bea1051e3ef79d291a48408dc16e722d86645714513c4daf",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/gnomod.toml": "47a2a30e4ab5a790d62b565644334646a62532328ce38b3b60d4ec5c25873ff6",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/guardians.gno": "20f443209539e9589846d35977f7745c1425143a48f180d491fa6ad7fdfb4559",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/marketplace.gno": "ff7a66cf07425f8305e26c5f0f45a392d210e004bce44baedc8c528d217aeb68",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/mint.gno": "36691e7eb6241178aacdfa6a18e290fd4cd99a9183c82b82af130c30a5bad593",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/reserve.gno": "3e1f2dabb4e353cce56be7454d2c65cce85f6487ced9df12be7b2c4161defd21",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/reveal.gno": "5bf876d23036a0caba69eedf357de612a10b426c99e71ff4437db6aea7ac74fb",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/sale.gno": "df7eb80581b8b61daa30e4ab6c4840b0f383938af8477ac1f43237e91467066b",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/guardians/snapshot.gno": "96250e24713063946e0d76ccb5b7fb4e32cdbac862dda2ddc9f6d88646b07ebc",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps/gnomod.toml": "4b7e0d96e4dc65b9257158f9892267effe5328c1f3ee7e64a83e24d831ea8366",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps/stamps.gno": "26a3bf892f67716d8c1873a6c437fa3d69281f7afc2e34c5ac6e4583881db303",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers/book.gno": "642f0364fb74b8176c455a6eb37025f1c8fb789cc433c332e80df1f135ec4027",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers/collections.gno": "161bbe1d3a81d61e040d771819ced7c265862f391dba5245135d88c3a5f726c2",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers/gnomod.toml": "c5daf189a8e7f3cec0f4ca4b6082e6a833536b1d0b27e8a2b36831a04cf13a28"
+  }
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "collection": "guardians",
+    "id": "1",
+    "artId": 1,
+    "tier": "Common",
+    "rank": 2729,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Root Cavern"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Pale Stone"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Rust Scout Jerkin"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Cheerful"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Short Round"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Pathfinder Swept Back"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "2",
+    "artId": 2,
+    "tier": "Common",
+    "rank": 2874,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Crimson Panel"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Pale Stone"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Garden Tunic"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Curious"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Twin Braids"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Cropped Brim"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  }
+]

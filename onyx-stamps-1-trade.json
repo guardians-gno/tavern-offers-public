@@ -1,0 +1,95 @@
+{
+  "chain": "onyx-1",
+  "observedTip": "1391015",
+  "realm": {
+    "book": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers",
+    "stamps": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps"
+  },
+  "token": "1",
+  "buyer": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+  "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+  "transactions": [
+    {
+      "hash": "06b008b75a0c348118c582bfd8e1cf6e14a9cccf5bf3311f9684e1f5e25309c1",
+      "height": "1390661",
+      "events": [
+        {
+          "type": "Transfer",
+          "realm": "gno.land/p/nt/grc721/v0",
+          "attributes": {
+            "token": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps.STAMP.0000000",
+            "from": "",
+            "to": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+            "tokenId": "1"
+          }
+        }
+      ]
+    },
+    {
+      "hash": "0bcf8e0abdcc488c0918669bb306283ae0df28172a82b3b6369f8ea9f95b54a3",
+      "height": "1390949",
+      "events": [
+        {
+          "type": "OfferPlaced",
+          "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers",
+          "attributes": {
+            "collection": "stamps",
+            "token": "1",
+            "amount": "10000"
+          }
+        }
+      ]
+    },
+    {
+      "hash": "1268051abffd25b0abd4e6eec166e18a11d93ef1eadda60b35f6561924673bbe",
+      "height": "1390975",
+      "events": [
+        {
+          "type": "Transfer",
+          "realm": "gno.land/p/nt/grc721/v0",
+          "attributes": {
+            "token": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps.STAMP.0000000",
+            "from": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+            "to": "g13vk90x7nwmh3r4h0pvu70qhesudwhesf4vmv69",
+            "tokenId": "1"
+          }
+        },
+        {
+          "type": "Transfer",
+          "realm": "gno.land/p/nt/grc721/v0",
+          "attributes": {
+            "token": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_stamps.STAMP.0000000",
+            "from": "g13vk90x7nwmh3r4h0pvu70qhesudwhesf4vmv69",
+            "to": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+            "tokenId": "1"
+          }
+        },
+        {
+          "type": "Sale",
+          "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers",
+          "attributes": {
+            "collection": "stamps",
+            "token": "1",
+            "buyer": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+            "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+            "gross": "10000",
+            "royalty": "0"
+          }
+        }
+      ]
+    }
+  ],
+  "ownerOf": "(\"g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz\" .uverse.address)",
+  "snapshot": {
+    "owner": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+    "seller": "",
+    "price": "0",
+    "listNonce": "0",
+    "buyer": "",
+    "bid": "0",
+    "bidNonce": "3",
+    "royalty": "0",
+    "escrow": "g13vk90x7nwmh3r4h0pvu70qhesudwhesf4vmv69",
+    "listFee": "0"
+  }
+}

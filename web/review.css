@@ -1,0 +1,24 @@
+.walk { max-width: 1180px; width: min(92%, 1180px); }
+nav.walk { display: flex; justify-content: space-between; align-items: center; min-height: 62px; }
+nav.walk a { font-weight: 700; }
+nav.walk span, .film-note, .walk dt { color: var(--muted); }
+main.walk { padding-block: clamp(32px, 6vw, 72px); }
+.walk h1 { font: 700 clamp(2.4rem, 6vw, 5rem)/1.03 var(--display); letter-spacing: -.04em; }
+.walk .lead { max-width: 68ch; color: var(--paper); margin-top: 16px; }
+.walk h2 { margin-bottom: 16px; font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacing: -.025em; }
+.spread { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 60px); margin-block: 36px; }
+.walk video { display: block; width: 100%; aspect-ratio: 16/9; background: var(--coal); }
+.walk .film-note { display: flex; flex-wrap: wrap; justify-content: space-between; margin-top: 10px; font-size: .9rem; }
+main.walk a { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; }
+.walk ol { margin: 0 0 14px; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.walk li { border-bottom: 1px solid var(--rule); }
+.walk summary { padding: 13px 0; cursor: pointer; font-weight: 600; }
+.walk summary::marker { color: var(--gold); }
+.walk details[open] { padding-bottom: 15px; }
+.walk details p { margin-bottom: 8px; color: var(--paper); }
+.walk code, #current-owner { overflow-wrap: anywhere; font: .93em/1.5 var(--mono); }
+.ownership { border-top: 1px solid var(--rule); padding-top: 24px; }
+.walk dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; margin: 20px 0; }
+.walk dd { margin-top: 4px; }
+#refresh-owner { display: block; margin-top: 8px; min-height: 36px; }
+@media (max-width: 760px) { .spread, .walk dl { grid-template-columns: 1fr; } }

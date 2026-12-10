@@ -1,0 +1,110 @@
+{
+  "chain": "tavern-partners-local",
+  "session": "fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221",
+  "path": "gno.land/r/jjoptimist/eventix",
+  "rounds": [
+    {
+      "revision": "3",
+      "status": "Approved",
+      "steps": [
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "3",
+          "stage": "Resubmitted",
+          "actor": "g1mnw9ry943gpr3px4qxkhm5hzs6sxxqvfsm93pt",
+          "method": "ResubmitCollection",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "9cb8ab80f9d51f0f48cea9012b802c3d769beaa2e3b7591cea8aa4d3a0722c42",
+          "height": 73,
+          "time": "2026-12-08T16:16:13.784709Z",
+          "team": "Eventix local ticket team",
+          "sample": "1",
+          "note": "Ticket event_1_ticket_1 is included in this application.",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=9cb8ab80f9d51f0f48cea9012b802c3d769beaa2e3b7591cea8aa4d3a0722c42&stage=Resubmitted&revision=3"
+        },
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "3",
+          "stage": "Approved",
+          "actor": "g15ah8m4qmlk9al74ux20xp52v4a6jvhw24k5y94",
+          "method": "ApproveRevision",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "eb6629e65a422d972977d9c8c010f1997f0e844efc7fb2a6fa5924b46e74b9a7",
+          "height": 75,
+          "time": "2026-12-08T16:16:14.251857Z",
+          "sample": "1",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=eb6629e65a422d972977d9c8c010f1997f0e844efc7fb2a6fa5924b46e74b9a7&stage=Approved&revision=3"
+        }
+      ]
+    },
+    {
+      "revision": "2",
+      "status": "Rejected",
+      "steps": [
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "2",
+          "stage": "Resubmitted",
+          "actor": "g1mnw9ry943gpr3px4qxkhm5hzs6sxxqvfsm93pt",
+          "method": "ResubmitCollection",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "cba056ae0ea090daed4fb87abc33f159ae3c7f718d07a0b2d81ecdca364e87d9",
+          "height": 63,
+          "time": "2026-12-08T16:16:11.515850Z",
+          "team": "Eventix local ticket team",
+          "sample": "1",
+          "note": "Event 1 uses the local resale extension.\nCreator royalty is 0%.",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=cba056ae0ea090daed4fb87abc33f159ae3c7f718d07a0b2d81ecdca364e87d9&stage=Resubmitted&revision=2"
+        },
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "2",
+          "stage": "Rejected",
+          "actor": "g15ah8m4qmlk9al74ux20xp52v4a6jvhw24k5y94",
+          "method": "RejectCollection",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "9111a893b80484725ccbfb1a4a90bcfb64269b837e71fbdb0cd04f25235248be",
+          "height": 71,
+          "time": "2026-12-08T16:16:13.281827Z",
+          "note": "Specify which ticket is included.",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=9111a893b80484725ccbfb1a4a90bcfb64269b837e71fbdb0cd04f25235248be&stage=Rejected&revision=2"
+        }
+      ]
+    },
+    {
+      "revision": "1",
+      "status": "Rejected",
+      "steps": [
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "1",
+          "stage": "Submitted",
+          "actor": "g1mnw9ry943gpr3px4qxkhm5hzs6sxxqvfsm93pt",
+          "method": "ApplyCollection",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "12fe4128c6fea21121f1bc532616dc7f175b8f2206bf7002fd3902113882691b",
+          "height": 47,
+          "time": "2026-12-08T16:16:08.077336Z",
+          "team": "External NFT demo",
+          "sample": "1",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=12fe4128c6fea21121f1bc532616dc7f175b8f2206bf7002fd3902113882691b&stage=Submitted&revision=1"
+        },
+        {
+          "path": "gno.land/r/jjoptimist/eventix",
+          "revision": "1",
+          "stage": "Rejected",
+          "actor": "g15ah8m4qmlk9al74ux20xp52v4a6jvhw24k5y94",
+          "method": "RejectCollection",
+          "contract": "gno.land/r/tavern_offers",
+          "hash": "cd384d172b34778fb1d1148d06c4428093f74b9b368db25ecc8c3636acd4d457",
+          "height": 57,
+          "time": "2026-12-08T16:16:10.251433Z",
+          "note": "Please confirm the event number | include its 0% royalty policy.",
+          "receipt": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221&tx=cd384d172b34778fb1d1148d06c4428093f74b9b368db25ecc8c3636acd4d457&stage=Rejected&revision=1"
+        }
+      ]
+    }
+  ],
+  "nextBefore": null,
+  "history": "http://127.0.0.1:5338/collections/history?path=gno.land%2Fr%2Fjjoptimist%2Feventix&session=fa49ef4ade6a0413d299b9f10f0a86bf96cbcf1f7f5e92b1ae6347b8b2270221"
+}

@@ -1,0 +1,96 @@
+{
+  "chain": "tavern-v2-local",
+  "session": "98e1bf7a877f1cebd8887efb3f1b4c2d3c658b82d84eff3126ac114185218e95",
+  "wallet": "Adena Chrome extension",
+  "book": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+  "collection": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+  "receipts": [
+    {
+      "height": 477,
+      "blockTime": "2026-12-09T06:27:31.634449Z",
+      "hash": "006a2a39863defd8377060516e8a3f90ed9b14be921224f02a1c11ebbdb9b5cd",
+      "func": "ApplyCollection",
+      "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "args": [
+        "Tavern Foo NFT Demo",
+        "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "1"
+      ],
+      "event": "CollectionApplied",
+      "attributes": {
+        "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "applicant": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+        "status": "Pending review"
+      }
+    },
+    {
+      "height": 525,
+      "blockTime": "2026-12-09T06:28:23.631770Z",
+      "hash": "4db1ee811a4cf6a459177dd148982067d865faca62cd451740018c93c8ab7815",
+      "func": "RejectCollection",
+      "caller": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "args": [
+        "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "1",
+        "Clarify how Foo NFT #1 was issued and who owns the sample."
+      ],
+      "event": "CollectionRejected",
+      "attributes": {
+        "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "revision": "1",
+        "operator": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+        "reason": "Clarify how Foo NFT #1 was issued and who owns the sample."
+      }
+    },
+    {
+      "height": 621,
+      "blockTime": "2026-12-09T06:30:08.130378Z",
+      "hash": "a6c104821eb2334c2d9284c1753009cd84cb1e48ab9777e902d5e74ae14cb757",
+      "func": "ResubmitCollection",
+      "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+      "args": [
+        "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "1",
+        "Tavern Foo NFT Demo Team",
+        "1",
+        "Foo NFT #1 was issued to the applicant when the local demo realm was initialized. The applicant still owns the sample."
+      ],
+      "event": "CollectionResubmitted",
+      "attributes": {
+        "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "revision": "2",
+        "applicant": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+        "response": "Foo NFT #1 was issued to the applicant when the local demo realm was initialized. The applicant still owns the sample."
+      }
+    },
+    {
+      "height": 652,
+      "blockTime": "2026-12-09T06:30:40.708925Z",
+      "hash": "5edd0c5ed38786f209b377a45c976794fad8ce0a963799bc0f9f1746bacdd154",
+      "func": "ApproveRevision",
+      "caller": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+      "args": [
+        "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "2"
+      ],
+      "event": "CollectionApproved",
+      "attributes": {
+        "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+        "operator": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
+        "sample": "1",
+        "revision": "2"
+      }
+    }
+  ],
+  "finalRegistry": {
+    "team": "Tavern Foo NFT Demo Team",
+    "path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+    "sample": "1",
+    "applicant": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+    "status": "Approved",
+    "revision": "2",
+    "rejection": "Clarify how Foo NFT #1 was issued and who owns the sample.",
+    "response": "Foo NFT #1 was issued to the applicant when the local demo realm was initialized. The applicant still owns the sample."
+  },
+  "finalSampleOwner": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv"
+}

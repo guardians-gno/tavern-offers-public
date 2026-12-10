@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tavern Market · Gno.land NFT</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Unbounded:wght@500;600;700&amp;display=swap"><link rel="stylesheet" href="/market.css"></head>
+<body><header class="masthead"><div class="shell top">
+  <a class="brand" href="https://guardians.family/" aria-label="Guardians homepage"><img src="/guardians-logo.svg" alt="Guardians"></a>
+  <nav aria-label="Tavern navigation"><a href="/" aria-current="page">Market</a><a href="/embed-example">Partner embeds</a><a id="partner-applications" href="/collections" hidden>Register collection</a></nav>
+  <span class="chain-label" id="network">Connecting to chain…</span>
+</div></header>
+<main class="shell"><section class="hero" aria-labelledby="market-title">
+  <img class="hero-art" src="/keepers.webp" alt="Three Guardians gathered around a glowing stone">
+  <div class="hero-copy">
+    <h1 id="market-title">TAVERN<br><span>MARKET</span></h1>
+    <p class="hero-deck">Browse the collection and inspect funded offers.</p>
+    <div class="hero-actions">
+      <a id="explore-catalog" class="button primary" href="#catalog">Explore NFTs</a>
+      <a id="candidate-market" href="http://127.0.0.1:5318/" class="button" hidden>Local v2 market</a>
+      <a id="explore-stamps" class="button" hidden>Try Tavern Stamps</a>
+    </div>
+    <a id="foo-sale" class="receipt-link" hidden>Follow the Foo NFT #1 sale →</a>
+    <a id="first-sale" class="receipt-link" hidden>View the 0.01 test GNOT sale receipt →</a>
+  </div>
+</section>
+<section id="catalog"><div class="headline"><div><h2>Explore NFTs</h2><p class="hint"><span id="catalog-networks">Guardians on mainnet · Tavern Stamps on Onyx testnet</span></p></div><button id="refresh">Refresh</button></div><div class="bar"><div class="tabs" aria-label="Collection"><button data-collection="" aria-pressed="true">All</button><button data-collection="guardians" aria-pressed="false">Guardians</button><button data-collection="foo721" aria-pressed="false" hidden>Foo NFT</button><button data-collection="eventix" aria-pressed="false" hidden>Eventix Tickets</button><button data-collection="stamps" aria-pressed="false">Tavern Stamps</button></div><div class="tools"><input type="search" aria-label="Search by NFT name or token ID" placeholder="Name or #ID" id="search"><select id="status" aria-label="Listing status"><option value="">All statuses</option><option value="listed">Buy now</option><option value="bid">Has offers</option></select></div></div>
+<div id="guardian-views" hidden>
+  <div class="tabs" aria-label="Guardians inventory">
+    <button data-guardian-view="all" aria-pressed="true">All Guardians</button>
+    <button data-guardian-view="store" aria-pressed="false">Store listings</button>
+    <button data-guardian-view="collectors" aria-pressed="false" hidden>Collector listings</button>
+    <button data-guardian-view="mine" aria-pressed="false">My Guardians</button>
+  </div>
+  <label class="watch-filter"><input id="watch-only" type="checkbox">Watchlist only <span id="watch-count">(0)</span></label>
+  <label class="watch-filter"><input id="target-only" type="checkbox">At or below target</label>
+  <details class="watch-transfer">
+    <summary>Transfer watchlist</summary>
+    <div class="tools"><button type="button" id="watch-export">Export JSON</button><button type="button" id="watch-import">Import JSON</button></div>
+  </details>
+  <dialog id="watch-import-review" aria-labelledby="watch-import-title">
+    <h2 id="watch-import-title">Import watchlist</h2>
+    <label class="watch-file-picker"><span>Choose JSON file</span><input id="watch-file" type="file" accept=".json,application/json" aria-describedby="watch-filename"></label>
+    <span id="watch-filename">No file selected</span>
+    <p id="watch-preview" role="status"></p>
+    <div class="tools"><button type="button" id="watch-merge" class="primary" disabled>Add to watchlist</button><button type="button" id="watch-import-cancel">Cancel</button></div>
+  </dialog>
+  <p id="watch-feedback" class="hint" role="status"></p>
+  <dialog id="target-editor" aria-labelledby="target-title">
+    <form id="target-form">
+      <h2 id="target-title">Buy target</h2>
+      <p id="target-venue" class="hint"></p>
+      <label for="target-price">Maximum price</label>
+      <input id="target-price" inputmode="decimal" required autocomplete="off" autofocus aria-describedby="target-venue target-error">
+      <p id="target-error" role="alert"></p>
+      <div class="tools"><button class="primary" type="submit">Save target</button><button type="button" id="target-cancel">Cancel</button><button type="button" id="target-remove">Remove target</button></div>
+    </form>
+  </dialog>
+  <a id="local-holdings-link" class="trade-receipt" hidden>Local collector holdings ↗</a>
+  <form id="guardian-address-form" hidden>
+    <button id="guardian-connect" type="button">Connect Adena</button>
+    <label>Public wallet address<input id="guardian-address" placeholder="g1…" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+    <button type="submit">Look up</button>
+  </form>
+  <p class="hint" id="guardian-wallet-note" role="status"></p>
+</div>
+<details class="market-filters" open><summary>Price, rarity and traits</summary>
+<div class="filter-grid">
+<label>Price basis<select id="basis"><option value="ask">Asking price</option><option value="bid">Highest offer</option><option value="last">Last indexed sale</option></select></label>
+<label>Min GNOT<input id="min" inputmode="decimal" placeholder="0"></label><label>Max GNOT<input id="max" inputmode="decimal" placeholder="Any"></label>
+<label>Artwork rarity<select id="tier"><option value="">All tiers</option></select></label>
+<label>Artwork trait<select id="trait"><option value="">All traits</option></select></label>
+<label>Sort by<select id="sort"><option value="">Default</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option><option value="rare">Rarest artwork</option></select></label>
+<button id="clear-filters" type="button">Clear filters</button></div>
+<p id="basis-hint" class="hint">Guardians rarity follows the artwork linked to each token. Stamps are unranked. Price filters apply to items with trading data.</p></details>
+<p id="filter-note" role="status"></p><div class="viewtabs" id="market-views"><button data-tab="items" aria-pressed="true">Items</button><button data-tab="offers" aria-pressed="false">Item offers</button><button data-tab="wallet" aria-pressed="false" hidden>Wallet offers</button><button data-tab="trades" aria-pressed="false" hidden>Wallet trades</button><a class="trade-receipt" id="store-wallet-link" href="/?view=mine#catalog" hidden>My Guardians</a><a id="local-wallet-link" hidden>Local wallet offers ↗</a><a id="local-trades-link" href="http://127.0.0.1:5302/?trades=all#market-views" hidden>Local wallet trades ↗</a></div>
+<nav id="portfolio-nav" aria-label="Guardians navigation" hidden><a id="portfolio-market">Store listings</a><a id="portfolio-listings">Collector listings</a><a id="portfolio-mainnet">Mainnet holdings</a><a id="portfolio-trades">Wallet trades</a><a id="portfolio-listing-history">My listing history</a></nav>
+<section id="wallet-trades" aria-label="Guardians wallet trades" hidden>
+  <div class="filter-grid">
+    <label>Wallet<select id="trade-wallet"></select></label>
+    <label hidden>Show<select id="holding-filter"><option value="all">All holdings</option><option value="listed">Listed for sale</option></select></label>
+    <label>Activity<select id="trade-side"><option value="all">Bought and sold</option><option value="bought">Bought</option><option value="sold">Sold</option><option value="listings">Listing history</option></select></label>
+    <label hidden>Listing history chain<select id="listing-chain"><option value="">Current chain</option></select></label>
+    <label id="address-label" hidden>Public wallet address<input id="trade-address" placeholder="g1…" autocapitalize="none" spellcheck="false" maxlength="80"></label>
+  </div>
+  <div id="wallet-performance" hidden>
+    <dl class="wallet-totals" aria-label="All-time Guardians wallet totals">
+      <div><dt>Total purchases</dt><dd id="purchase-total"></dd></div>
+      <div><dt>Sales after royalties</dt><dd id="proceeds-total"></dd></div>
+      <div><dt>Realized P&amp;L</dt><dd id="pnl-total"></dd></div>
+    </dl>
+    <p class="hint" id="performance-note"></p>
+  </div>
+  <p id="holding-feedback" role="status" hidden></p>
+  <dialog id="holding-review" aria-labelledby="holding-review-title">
+    <form method="dialog"><h2 id="holding-review-title">Review offer</h2>
+      <label id="ask-label" hidden>Asking price (test GNOT)<input id="holding-ask" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00"></label>
+      <dl id="holding-terms"></dl>
+      <p class="hint">Settlement uses local test GNOT. Network fees are excluded.</p>
+      <div class="tools"><button value="cancel" formnovalidate autofocus>Back</button><button value="accept" class="primary">Accept offer</button></div>
+    </form>
+  </dialog>
+  <details id="held-guardians" open hidden>
+    <summary id="holdings-title">Held Guardians</summary>
+    <p class="hint" id="holding-status" role="status"></p>
+    <ul id="holding-list"></ul>
+    <p id="no-listed-holdings" class="hint" hidden>No Guardians listed for sale by this wallet.</p>
+  </details>
+  <p class="hint" id="trade-status" role="status"></p>
+  <div id="trade-list"></div>
+  <button id="more-trades" type="button" hidden>Load more trades</button>
+</section>
+<div id="wallet-tools" class="filter-grid" hidden>
+  <label>Local test wallet<select id="wallet-role"><option value="seller">Seller</option><option value="buyer">Buyer</option></select></label>
+  <label>Active offers<select id="wallet-side"><option value="received">Received</option><option value="sent">Sent</option></select></label>
+</div><p class="hint" role="status" id="inventory-note"></p><div id="lookup-links" class="tools" hidden></div><div id="results" aria-live="polite"></div><button type="button" id="load-more" hidden>Load more NFTs</button></section><section class="analytics" id="guardian-analytics" hidden></section><section class="analytics" id="market-analytics"></section></main><footer class="shell">Tavern Offers · Gno.land</footer><script type="module" src="/market.mjs"></script></body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review history · Tavern</title><link rel="stylesheet" href="/market.css">
+<style>
+main.review{max-width:850px;margin:32px auto 80px;padding:0 20px;overflow-wrap:anywhere}
+.review h1{font:700 clamp(24px,4vw,36px)/1.2 var(--display);margin:20px 0 6px}
+.review h2{font-size:19px;margin:0}.review h3{font-size:16px;margin:0}
+.review .realm,.review dt,.review time{color:var(--muted)}.review .realm,.review dd{font-family:var(--mono);font-size:.9rem}
+.review select{max-width:100%}.review .round{border-top:1px solid var(--rule);padding:20px 0}.round header,.stage-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.review ol{padding:0;list-style:none}.review li{margin:16px 0 0}.review a{text-decoration:underline;text-underline-offset:3px;color:var(--gold)}
+.review p{margin:.4em 0}.review .note{white-space:pre-wrap}.review dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px;margin:22px 0}
+.review dd{margin:0;align-self:center;white-space:pre-wrap}.review time{font-size:.9rem}.review .nav{margin:24px 0}
+.review .trades{margin:22px 0;padding:14px 0 0 16px;border-left:2px solid var(--rule)}
+.review .trades small{display:block;color:var(--muted);margin-top:4px}.review .trades p{font-family:var(--mono);font-size:.88rem}
+.review video{width:100%;height:auto;margin:12px 0}.review summary{cursor:pointer;color:var(--gold)}
+@media(max-width:520px){.review dl{display:block}.review dd{margin-bottom:12px}.stage-heading{flex-wrap:wrap}}
+</style></head><body>
+<header class="masthead"><nav class="shell top" aria-label="Tavern navigation"><a href="/">Tavern Market</a><a href="/collections">Collection applications</a></nav></header>
+<main class="review"><h1 id="title">Review history</h1><p class="realm" id="realm"></p>
+<p id="origin"></p><nav id="sessions" class="nav" aria-label="Review sessions"></nav>
+<section id="foo-sale" hidden aria-label="Foo NFT sale walkthrough"><p><a href="/?collection=foo721&amp;id=1">Foo NFT #1 · View current owner</a></p>
+<details id="sale-film" hidden><summary>Watch the sale walkthrough · 1:13</summary>
+<video controls playsinline preload="none" aria-label="Foo NFT sale walkthrough with English narration and captions"></video></details></section>
+<p id="message" role="status">Reading confirmed transactions…</p><div id="records"></div><nav id="links" class="nav" aria-label="Review navigation"></nav></main>
+<script type="module" src="/review-history.mjs"></script></body></html>

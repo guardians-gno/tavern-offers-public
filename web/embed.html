@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Partner embeds · Tavern</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Unbounded:wght@500;600;700&amp;display=swap"><link rel="stylesheet" href="/market.css"></head><body><header class="masthead"><div class="shell top">
+  <a class="brand" href="https://guardians.family/" aria-label="Guardians homepage"><img src="/guardians-logo.svg" alt="Guardians"></a>
+  <nav aria-label="Tavern navigation"><a href="/">Market</a><a href="/embed-example" aria-current="page">Partner embeds</a></nav>
+
+</div></header>
+<main class="shell partner"><div class="crumb"><a href="/">Market</a> / Partner embeds</div><h1>Partner embeds</h1><p class="purpose">Embed a Guardians ownership card or a Tavern Stamps offer card on your site.</p>
+<div class="partner-layout"><div>
+<label for="choose">Collection</label><select id="choose"><option value="guardians">Guardians</option><option value="stamps">Tavern Stamps · Test collection</option></select>
+<label for="token-id">Token ID</label><input id="token-id" type="text" inputmode="numeric" value="1" maxlength="9" required pattern="[1-9][0-9]{0,8}" aria-describedby="embed-status">
+<label for="snippet">Embed code</label><textarea id="snippet" readonly rows="5"></textarea>
+<button id="copy" type="button">Copy embed code</button> <a id="checkout" target="_blank" rel="noopener">Open item</a>
+<p id="embed-status" role="status" aria-live="polite"></p></div>
+<iframe id="preview" title="NFT card preview"></iframe></div></main>
+<script type="module">
+const select = document.querySelector("#choose");
+const token = document.querySelector("#token-id");
+const frame = document.querySelector("#preview");
+const snippet = document.querySelector("#snippet");
+const copy = document.querySelector("#copy");
+const checkout = document.querySelector("#checkout");
+const status = document.querySelector("#embed-status");
+
+function update() {
+  const valid = token.validity.valid;
+  token.setAttribute("aria-invalid", String(!valid));
+  copy.disabled = !valid;
+  checkout.hidden = !valid;
+  frame.hidden = !valid;
+  status.textContent = valid ? "" : "Enter a token ID from 1 to 999999999.";
+  if (!valid) {
+    snippet.value = "";
+    frame.removeAttribute("src");
+    checkout.removeAttribute("href");
+    return;
+  }
+  const params = new URLSearchParams({collection: select.value, id: token.value});
+  const card = new URL("/widget", location.origin);
+  card.search = params;
+  frame.src = card.href;
+  checkout.href = "/?" + params;
+  const name = select.value === "stamps" ? "Tavern Stamps" : "Guardians";
+  snippet.value = '<iframe src="' + card.href.replaceAll("&", "&amp;") + '" title="' + name + ' #' + token.value + ' NFT details" width="100%" height="530"></iframe>';
+}
+
+copy.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(snippet.value);
+    status.textContent = "Embed code copied.";
+  } catch {
+    snippet.focus();
+    snippet.select();
+    status.textContent = "Embed code selected. Copy it with your keyboard.";
+  }
+};
+select.onchange = update;
+token.oninput = update;
+update();
+</script></body></html>

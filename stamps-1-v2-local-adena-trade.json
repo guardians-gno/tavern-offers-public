@@ -1,0 +1,115 @@
+{
+  "chain": "tavern-v2-local",
+  "environment": "Two Chrome Adena accounts signed on an isolated loopback chain.",
+  "nodeRelease": "v1.8.1-rc.1",
+  "nodeRevision": "296f29ac3a70e2110bdc84c0975aa43625b31132",
+  "firstBlockHash": "20df64da71168de79010fc5061fde071968adb414f059c7a9bc067f528fedb6d",
+  "manifestSha256": "afa132ea066249613f7e330a1df94ef79b661d356d5f96b64df9140adefe26d4",
+  "collection": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps",
+  "orderBook": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+  "token": "1",
+  "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+  "buyer": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+  "mint": {
+    "mint": {
+      "id": "1",
+      "owner": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv"
+    },
+    "status": "confirmed",
+    "height": "142",
+    "hash": "4348de3543c9554ff5dcef23200580a0bac437f50029b09c83f24ec826b53222",
+    "sales": [],
+    "evidence": {
+      "chain": "tavern-v2-local",
+      "memo": "Tavern Offers · stamps #1 · 2fee2fda-2972-47c3-859b-7af81fed83da",
+      "calls": [
+        {
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps",
+          "func": "Claim",
+          "args": []
+        }
+      ]
+    }
+  },
+  "offer": {
+    "status": "confirmed",
+    "height": "200",
+    "hash": "d162d506c1c302bff0d5ad23d19913724e8ff17fdd1ab0b26d993ceaff082549",
+    "sales": [],
+    "evidence": {
+      "chain": "tavern-v2-local",
+      "memo": "Tavern Offers · stamps #1 · 78f0ef12-8853-460f-b122-6eee0d65574e",
+      "calls": [
+        {
+          "caller": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+          "send": "10000ugnot",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Bid",
+          "args": [
+            "stamps",
+            "1",
+            "10000",
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "confirmed",
+    "height": "252",
+    "hash": "ec4b2fd082ea648b10a776a9da2af092379a26e99276b2bee21f488e1c827509",
+    "sales": [
+      {
+        "collection": "stamps",
+        "token": "1",
+        "buyer": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz",
+        "seller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+        "gross": "10000",
+        "royalty": "0"
+      }
+    ],
+    "evidence": {
+      "chain": "tavern-v2-local",
+      "memo": "Tavern Offers · stamps #1 · 1519a205-bcd4-47a5-bb96-27b2cee95e0a",
+      "calls": [
+        {
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Prepare",
+          "args": [
+            "stamps",
+            "1"
+          ]
+        },
+        {
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps",
+          "func": "TransferFrom",
+          "args": [
+            "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+            "g1n7w09k022r0nqpkuy9d7tj42u4w20l6pzk7vp2",
+            "1"
+          ]
+        },
+        {
+          "caller": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+          "send": "",
+          "pkg_path": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+          "func": "Accept",
+          "args": [
+            "stamps",
+            "1",
+            "1",
+            "10000"
+          ]
+        }
+      ]
+    }
+  },
+  "ownerAfter": "g1kwrn9m9v748qwdfqqqvhed43xrek6hwuw3slsz"
+}

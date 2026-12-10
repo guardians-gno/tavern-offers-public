@@ -1,0 +1,10 @@
+{
+  "manifestSha256": "7be694354b90988a5f3bc7efee7bb68983eb6d7761bc7fd63288be9cf351a7bf",
+  "vmRevision": "296f29ac3a70e2110bdc84c0975aa43625b31132",
+  "activationBytes": {
+    "stamps": 12803,
+    "foo721": 13036,
+    "eventix": 13077,
+    "book": 40978
+  }
+}

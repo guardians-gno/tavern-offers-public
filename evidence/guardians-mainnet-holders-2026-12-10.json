@@ -1,0 +1,134 @@
+{
+  "observedDate": "2026-12-10",
+  "network": "gnoland-1",
+  "source": "https://api.onbloc.xyz/v1/nft-collections?page=1&limit=100",
+  "totalCollections": 21,
+  "collections": [
+    {
+      "name": "Guardians",
+      "realm": "gno.land/r/g1nmqhha0ua730vejxqhrelldm4pga5j5ptle5ea/guardians",
+      "holders": 318,
+      "totalSupply": 3333
+    },
+    {
+      "name": "GNOSWAP NFT",
+      "realm": "gno.land/r/gnoswap/gnft",
+      "holders": 212,
+      "totalSupply": 1590
+    },
+    {
+      "name": "Bazaar Gens",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/bazaargens",
+      "holders": 108,
+      "totalSupply": 218
+    },
+    {
+      "name": "gnofly planes",
+      "realm": "gno.land/r/g1t2kg2vtr3fukg43eujkn6x53gfdyakhngt4sfd/gnofly/nfts/planes",
+      "holders": 58,
+      "totalSupply": 225
+    },
+    {
+      "name": "Settlers",
+      "realm": "gno.land/r/g17khqpukees4237dtn3astzapmp462vjhsz6st4/settlers/nft",
+      "holders": 34,
+      "totalSupply": 34
+    },
+    {
+      "name": "GNO Gems",
+      "realm": "gno.land/r/g17cjym5e9hhws46lt6329pv2gtx2ay0503hgems/gems/stable",
+      "holders": 21,
+      "totalSupply": 41
+    },
+    {
+      "name": "Guardians TEST",
+      "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/guardians_pilot_v1",
+      "holders": 5,
+      "totalSupply": 10
+    },
+    {
+      "name": "gnofly skins",
+      "realm": "gno.land/r/g1t2kg2vtr3fukg43eujkn6x53gfdyakhngt4sfd/gnofly/nfts/skins",
+      "holders": 3,
+      "totalSupply": 3
+    },
+    {
+      "name": "AdCol",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/adcol",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "Col3333",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/col3333",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "Shown",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/shown",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "StdNFT",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/stdnft",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "GnoFish Sea",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/seafish",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "Golden Ticket",
+      "realm": "gno.land/r/g1sw5xklxjjuv0yvuxy5f5s3l3mnj0nqq626a9wr/goldenticket",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "Golden Ticket",
+      "realm": "gno.land/r/g1sw5xklxjjuv0yvuxy5f5s3l3mnj0nqq626a9wr/goldenticket/v2",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "Trial Mint",
+      "realm": "gno.land/r/g1wx60nkcp5lfsxmedeg7sfs47tzxkath05u63t4/trialmint2/stable",
+      "holders": 1,
+      "totalSupply": 1
+    },
+    {
+      "name": "StdCol",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/stdcol",
+      "holders": 0,
+      "totalSupply": 0
+    },
+    {
+      "name": "Test",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/c/test",
+      "holders": 0,
+      "totalSupply": 0
+    },
+    {
+      "name": "Genesis",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/gcol",
+      "holders": 0,
+      "totalSupply": 0
+    },
+    {
+      "name": "Genesis",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/bazaar/gcol2",
+      "holders": 0,
+      "totalSupply": 0
+    },
+    {
+      "name": "GnoFish",
+      "realm": "gno.land/r/g1n4pl5uc4yt5r96m9w6fmdznx3x0jyg8l6arhmt/gnofish",
+      "holders": 0,
+      "totalSupply": 0
+    }
+  ]
+}

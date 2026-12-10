@@ -1,0 +1,14 @@
+{
+  "manifestSha256": "7be694354b90988a5f3bc7efee7bb68983eb6d7761bc7fd63288be9cf351a7bf",
+  "chainId": "onyx-1",
+  "publicKey": "gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pq0vpyy93js6w56adwgtsqagvt8ek7njrqladc2cf6kk0eahlgfcfvqx5fn5",
+  "gasWanted": "150000000",
+  "fee": "150000ugnot",
+  "maxDeposit": "20000000ugnot",
+  "unsignedSha256": {
+    "stamps": "279ac36dd542a4311d0bb333ae59c0c89766c4cb4fd4d18a24be431d947294ac",
+    "foo721": "6886c46d57aa1afc599596202b92c714e23ce5c31a8f5f88a4d7dad10a73b6d5",
+    "eventix": "285f6920a36be5acd7ab35569a95518767e2036bf143e8893df6e794ae840972",
+    "offers": "f0a9d1894aae83fa23fff986d80f13e97c5f89b1d6eba7c756a02e5a6b445cd1"
+  }
+}

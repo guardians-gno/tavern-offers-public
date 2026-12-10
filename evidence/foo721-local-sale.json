@@ -1,0 +1,25 @@
+{
+  "chain": "tavern-partners-local",
+  "collection": "gno.land/r/demo/foo721",
+  "tokenId": "1",
+  "upstreamCommit": "9c8eb132e483d6fd324d92c193e629ad65a98a37",
+  "sourceSha256": "61b56298c0bf33fc2d9e75625cf3c5d75610ed6d9cb3967ea4514af3635970e6",
+  "seller": "g10ds4k3z75056p4ehj5zfr9z3zjllahlyyp0zwq",
+  "buyer": "g1ejdv3jcup4g7zhegrxw60c369jjrzyt353hl7w",
+  "ownerAtSaleBlock": "g1ejdv3jcup4g7zhegrxw60c369jjrzyt353hl7w",
+  "amountsUgnot": {
+    "listing": "20000",
+    "offer": "10000",
+    "sale": "10000",
+    "royalty": "0",
+    "sellerProceeds": "10000"
+  },
+  "transactions": {
+    "application": "e5be280752e8077a1c01cdff3a039673d4a56136c078e39d1a61462d144d97f6",
+    "listing": "a5a0c406895048da38a33c246e4681337574e4ff817ad427902454a2fa120445",
+    "offer": "eeaff2f49e02515b72870ca3ec5355400c5968edab8120e87f3d53145985a3dc",
+    "sale": "a19eac773f1a82618966303ac13b676b7b0d76a1cd994bdff0ec2892879abef3"
+  },
+  "saleHeight": "111",
+  "receipt": "http://127.0.0.1:5328/?collection=foo721&id=1&tx=a19eac773f1a82618966303ac13b676b7b0d76a1cd994bdff0ec2892879abef3#history"
+}

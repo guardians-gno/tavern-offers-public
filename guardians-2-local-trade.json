@@ -1,0 +1,61 @@
+{
+  "chain": "tavern-guardians-local",
+  "entry": "Tavern market → Guardians → Guardians #2 → Make an offer → Accept",
+  "collectionRealm": "gno.land/r/g1nmqhha0ua730vejxqhrelldm4pga5j5ptle5ea/guardians",
+  "tokenId": "2",
+  "artworkEdition": "0390",
+  "offer": {
+    "height": "51",
+    "hash": "701cfd80eceaf34465dcc1efa89c8c71f2f9644ed71640dfc82eb4b0b415eab4",
+    "amount": "10000ugnot"
+  },
+  "acceptance": {
+    "status": "confirmed",
+    "height": "55",
+    "hash": "81997552e6d0efa8eb92f2ccb1be037a9f05246c5ca6fd114d7fac32b1dfa6e8",
+    "sales": [
+      {
+        "collection": "guardians",
+        "token": "2",
+        "buyer": "g1afdvazt5xyuvshwf9vl40y498a2nfwdaquy937",
+        "seller": "g1x49gswu8eeqgp05ne70jeeffyudcftpjrwt7pz",
+        "gross": "10000",
+        "royalty": "400"
+      }
+    ]
+  },
+  "ownerBefore": "g1x49gswu8eeqgp05ne70jeeffyudcftpjrwt7pz",
+  "ownerAfter": "g1afdvazt5xyuvshwf9vl40y498a2nfwdaquy937",
+  "openOfferAfter": "0ugnot",
+  "escrow": "g1qa4ty8nz7fpg2w3plvcmrufe6zsj45q2zefpuh",
+  "paymentsFromEscrow": [
+    {
+      "to": "g1lp547ww848djw0ammpqswegg7tc6xczqqtx07n",
+      "amount": "400ugnot"
+    },
+    {
+      "to": "g1x49gswu8eeqgp05ne70jeeffyudcftpjrwt7pz",
+      "amount": "9600ugnot"
+    }
+  ],
+  "balances": {
+    "beforeOffer": {
+      "buyer": "10000000000ugnot",
+      "seller": "10000000000ugnot",
+      "treasury": "0ugnot",
+      "escrow": "0ugnot"
+    },
+    "afterOffer": {
+      "buyer": "9999736400ugnot",
+      "seller": "10000000000ugnot",
+      "treasury": "0ugnot",
+      "escrow": "10000ugnot"
+    },
+    "afterAcceptance": {
+      "buyer": "9999736400ugnot",
+      "seller": "9999323500ugnot",
+      "treasury": "400ugnot",
+      "escrow": "0ugnot"
+    }
+  }
+}

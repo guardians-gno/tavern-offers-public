@@ -1,0 +1,322 @@
+[
+  {
+    "collection": "guardians",
+    "id": "1",
+    "serial": "1067",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/1067.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/1067.png",
+    "tier": "Epic",
+    "rank": 165,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Rune Archive"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Deep Bronze"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Aqua Bathrobe"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Split Fork"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Pathfinder Swept Back"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Ember Orb"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "2",
+    "serial": "0390",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/0390.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/0390.png",
+    "tier": "Common",
+    "rank": 2458,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Mist Slate"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Deep Bronze"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Snack Commander"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch Left"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Quiet Smile"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Pathfinder Swept Back"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "3",
+    "serial": "3046",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/3046.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/3046.png",
+    "tier": "Common",
+    "rank": 1987,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Common Stone"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Earth Umber"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Rust Scout Jerkin"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Amber Shades"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Pencil Moustache"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Rounded Mason Dome"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "4",
+    "serial": "2369",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/2369.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/2369.png",
+    "tier": "Uncommon",
+    "rank": 1404,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Cosmos Path"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Earth Umber"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Roadworn Poncho"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Cheerful"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Patched Traveller"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Lantern Miner"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "5",
+    "serial": "1692",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/1692.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/1692.png",
+    "tier": "Common",
+    "rank": 2222,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Mist Slate"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Warm Peach"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Moss Patchwork"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Split Fork"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Rune Keeper"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Scarlet Potion"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "6",
+    "serial": "1015",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/1015.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/1015.png",
+    "tier": "Common",
+    "rank": 2861,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Dusk Plum"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Golden Ochre"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Roadworn Poncho"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wink"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Side Flow"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Soft Slouch"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "7",
+    "serial": "0338",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/0338.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/0338.png",
+    "tier": "Common",
+    "rank": 2518,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Mist Slate"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Golden Ochre"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Forge Master Harness"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Side Glance"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Medium Boxed"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Rounded Mason Dome"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "collection": "guardians",
+    "id": "8",
+    "serial": "2994",
+    "tokenURI": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/metadata/2994.json",
+    "image": "https://guardians-genesis-assets.moonsu0706.workers.dev/release/6e6cda0e2e9de25b/images/2994.png",
+    "tier": "Uncommon",
+    "rank": 960,
+    "rankedSupply": 3326,
+    "traits": [
+      {
+        "trait_type": "Background",
+        "value": "Rune Archive"
+      },
+      {
+        "trait_type": "Body",
+        "value": "Sun Copper"
+      },
+      {
+        "trait_type": "Outfit",
+        "value": "Plain Linen Robe"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wink"
+      },
+      {
+        "trait_type": "Mouth & Beard",
+        "value": "Full Goatee"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Banana Wizard"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Clockwork Raven"
+      }
+    ]
+  }
+]
