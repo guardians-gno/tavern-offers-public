@@ -83,7 +83,7 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 
 The full local build and test suite passed on `59b7aea`. A fresh clone of `bd5cfa5` passed four reviewer checks. In an offline Chrome session, the exported HTML played the film, opened all five receipts and downloaded JSON identical to the repository evidence.
 
-From a clean clone, run the same build and tests as GitHub Actions:
+From a clean clone, use Node.js 22.19 or later for the Wrangler steps and run the same build and tests as GitHub Actions.
 
 ```sh
 npm ci

@@ -16,7 +16,7 @@ Two Adena wallets took Foo NFT #1 from collection application to sale on Decembe
 
 For a single file you can open or share, run `npm run review:export` with Node.js 22.13 or later. Open `build/Tavern-Offers-Foo-NFT-1.html` in a browser. It includes the English film, five expandable receipts, the JSON download and the buyer at settlement. The file works offline. The original Onyx transaction links need internet access.
 
-From the repository root, use Node.js 22.13 or later to start the preview. Leave it running while using the local links.
+From the repository root, use Node.js 22.19 or later to start the Wrangler preview. Leave it running while using the local links.
 
 ```sh
 npm ci

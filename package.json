@@ -36,5 +36,5 @@
     "worker:check": "node hosting/check.mjs",
     "worker:bundle": "wrangler deploy --config wrangler.jsonc --dry-run --outdir ./build/worker"
   },
-  "devDependencies": {"wrangler": "4.92.0"}
+  "devDependencies": {"wrangler": "4.173.0"}
 }
