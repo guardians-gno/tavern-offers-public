@@ -12,6 +12,8 @@ A marketplace on the Onyx testnet where collectors back NFT offers with GNOT. Se
 
 **Project description**
 
+Tavern Offers is live on the Onyx testnet. As of December 13, 2026, the Tavern mainnet deployment required for final judging is pending.
+
 We are the team behind Guardians, a pixel-art profile-picture collection on Gno.land mainnet. We reported Guardians as the network’s #1 NFT collection by holder count during its October mint. On December 10 it still led all 21 collections indexed by GnoScan, with 318 holder addresses and 3,333 NFTs issued. It was the only indexed collection to pass 3,000 tokens. With Tavern, we want other Gno.land communities to have a market for their NFTs after mint day. Collectors can make funded offers, creators can receive royalties and anyone can verify a sale. [October mint update](https://x.com/_GuardiansNFT/status/2112019438774145115) · [GnoScan mainnet collection data](https://api.onbloc.xyz/v1/nft-collections?page=1&limit=100)
 
 An NFT collector can offer a price below a seller’s asking price and put the funds behind it. Tavern holds that offer in escrow. When the seller accepts, one Gno transaction transfers the NFT to the buyer and pays the seller and any creator royalty. Collection teams can apply with a sample they own. An operator checks the sample and its supported transfer adapter before opening the collection for trading.
@@ -56,14 +58,20 @@ Run `npm ci` and `npm run review:preview` from the checkout, then open the [Foo 
 
 ## Submission links and release checklist
 
-- [ ] **Release the source.** Once publication is approved, publish the standalone submission snapshot to a new repository. Keep the development repository private. Confirm CI passes on the public revision and open its README while signed out.
-- [x] **Provide a demo video link.** The judge link played the revised English film to the end in a signed-out Chrome profile on December 11, 2026. Use the separately shared playback URL in the video field. [Demo video source](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
-- [ ] **Check the links in the DoraHacks preview.** Use the public repository and video URLs and the existing Onyx order book as the deployment URL. Convert any repository-relative evidence links included in the form to public URLs for the submission revision. Open the links and the five Onyx receipts while signed out. The website can stay local. [Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
-- [ ] **Submit the BUIDL after approval.** Confirm the team and deadline on the event form, submit to Gnome Tavern, and save the BUIDL URL after it appears in the event. [Submit Build](https://dorahacks.io/hackathon/gnome-tavern/build)
+- [ ] **Release the source for initial screening.** Publish only the reviewed submission branch to its own public GitHub repository after authorization. Check the public revision in CI and open the README while signed out.
+- [x] **Provide the demo video.** The judge link played the revised English film to the end in a signed-out browser on December 11. Use that playback URL in the video field and label the sale as an Onyx demonstration. [Demo video source](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
+- [ ] **Enter the final screening round.** Confirm the team and enter the BUIDL with the public source, video and live Onyx realm. To qualify for the last GNOT allocation, the build must pass GPAS and initial screening by **December 16, 2026 at 01:00 UTC (10:00 KST)**. Distribution to qualifying deployment wallets is due by **13:00 UTC (22:00 KST)** that day. [Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Competition entry](https://dorahacks.io/hackathon/gnome-tavern/build)
+- [ ] **Verify the mainnet deployment.** Use the same key that deployed Tavern on Onyx. Before signing, check the mainnet dependencies, wallet balance, fees and storage deposit on `gnoland-1`. After activation, open the Tavern order book on mainnet Gnoweb and record its full package path and confirmed deployment transaction. [Mainnet RPC](https://rpc.gno.land/) · [Organizer’s December 11 update](https://x.com/_gnoland/status/2131425976332730521)
+- [ ] **Complete the DoraHacks entry.** In **My BUIDLs → Tavern Offers → Edit → Details**, place the two fields below at the top using the verified mainnet values. Update the deployment status in the description and README. Convert repository-relative evidence links to public links pinned to the release commit. From a signed-out browser, check the source, video, mainnet realm and five Onyx receipts. Save the entry by **December 18, 2026 at 01:00 UTC (10:00 KST)** and retain the event BUIDL URL.
+
+| Field at the top of Details | Value to enter after activation |
+| --- | --- |
+| Mainnet deployment link | The public Gnoweb URL that opens the deployed Tavern Offers realm on mainnet |
+| Mainnet realm or package path | The full package path returned by the verified mainnet deployment |
 
 ### Judging criteria reference
 
-Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scores technical quality (40%), user appeal (20%), creativity (20%), and documentation and demo (20%). The local web preview is available to reviewers who run the README command. The testnet deployment link above opens directly in a browser. [Event rules](https://dorahacks.io/hackathon/gnome-tavern/detail) · [Submit Build](https://dorahacks.io/hackathon/gnome-tavern/build)
+Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scores technical quality (40%), user appeal (20%), creativity (20%), and documentation and demo (20%). The local web preview is available to reviewers who run the README command. Onyx provides the screening build and sale evidence. Final eligibility requires a live mainnet deployment. [Event rules](https://dorahacks.io/hackathon/gnome-tavern/detail) · [Submit Build](https://dorahacks.io/hackathon/gnome-tavern/build)
 
 | Criterion | Evidence or remaining action |
 | --- | --- |
@@ -71,6 +79,7 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 | Public GitHub repository with real Gno code | Use the public snapshot repository URL in the entry once available. Verify the final revision in CI and confirm signed-out access. |
 | GPAS compilation and pending reviews | Use `review:onyx` for the three v1 pilot paths and `preflight:onyx` for the four deployed v2 paths. A missing verdict, unavailable page or pending package requires another check. |
 | Live testnet deployment and working link | Open the v2 order book and the five Foo NFT #1 receipts above. The README also links each realm and deployment transaction. |
+| Mainnet deployment for final judging and prizes | Pending. Verify the live Tavern realm, then enter its Gnoweb URL and full path at the top of DoraHacks Details. |
 | README matches the code | Compare release scope, supported collections, fee behavior, catalog coverage, history window and wallet instructions with the running product. |
 | State-changing calls check the caller | Review each new entry point. Signed tests exercise caller restrictions on cancellation, preparation and withdrawal. Stamps claims mint to the caller. Transfers check the sender. |
 | GNOT handling | Check exact denomination and amount, refund and royalty settlement, payment rejection on free calls, stale orders and escrow balances. Run the native and signed tests. |
@@ -114,7 +123,7 @@ The local Worker checkout uses the verified Onyx v1 namespace. A subsequent revi
 
 ## Standalone checkout verification
 
-A fresh local clone was exercised with its own npm installation, public Gno source checkout and freshly built binaries. At revision `f9afb16`, both candidate realm test suites and both signed collection trade scenarios passed. The Worker dry run and functional check passed. The Onyx release archive matched all three live packages at block 1404198. Desktop and mobile browser checks exercised partner token selection, invalid input, the item link and the copy action. Current CI runs are available in [GitHub Actions](https://github.com/guardians-gno/tavern-offers/actions).
+A fresh local clone was exercised with its own npm installation, public Gno source checkout and freshly built binaries. At revision `f9afb16`, both candidate realm test suites and both signed collection trade scenarios passed. The Worker dry run and functional check passed. The Onyx release archive matched all three live packages at block 1404198. Desktop and mobile browser checks exercised partner token selection, invalid input, the item link and the copy action.
 
 The market now discovers minted IDs from both pilot contracts in pages of eight per collection. Local signed tests claimed Stamps through #9, read the second page and checked its owner. Desktop and mobile checks opened the real Onyx Stamps #1 detail and the empty Guardians collection through the market.
 

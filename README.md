@@ -2,7 +2,13 @@
 
 Tavern Offers lets NFT collectors name a price and back it with test GNOT on the Onyx testnet. When a seller accepts, the order book delivers the NFT, pays the seller and distributes any creator royalty in one transaction. Collection teams can apply with a sample NFT. An operator reviews the collection and its supported transfer adapter before trading opens.
 
-### From Guardians to Tavern
+## Hackathon deployment status
+
+Tavern Offers is live on Onyx. Its Gno.land mainnet deployment is pending as of December 13, 2026. The organizer requires a live mainnet build for judging and prizes. The video and five Foo NFT receipts document the Onyx deployment. [Live Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Organizer’s December 11 update](https://x.com/_gnoland/status/2131425976332730521)
+
+The final GNOT funding round covers builds that pass GPAS and initial screening by December 16 at 01:00 UTC (10:00 KST). After deployment on `gnoland-1` with the original Onyx deployment key, the team must add the verified mainnet Gnoweb URL and full realm or package path to DoraHacks by December 18 at 01:00 UTC (10:00 KST). [Submission checklist](SUBMISSION.md#submission-links-and-release-checklist)
+
+## From Guardians to Tavern
 
 We built Guardians, a collection of 3,333 pixel-art profile pictures on Gno.land mainnet. During the October mint, we reported that Guardians had the most holders of any NFT collection on Gno.land. On December 10 it still ranked first on GnoScan, with 318 holder addresses across a field of 21 indexed collections. Guardians was also the only collection in that snapshot with more than 3,000 tokens issued. [October mint update](https://x.com/_GuardiansNFT/status/2112019438774145115) · [December holder and supply counts](evidence/guardians-mainnet-holders-2026-12-10.json)
 
@@ -265,4 +271,4 @@ For a local preview of the Cloudflare Worker, install the locked development dep
 | `hosting/` | Worker entry point, asset builder and functional checks |
 | `scripts/` | Reproducible tool setup, Onyx preview and read-only deployment verification |
 
-The [submission checklist](SUBMISSION.md) tracks the public repository, hosted checkout, demo video and remaining release evidence. Keep these links current when publishing the final entry.
+The [submission checklist](SUBMISSION.md) tracks source publication, mainnet deployment evidence, demo playback and the final DoraHacks entry. Keep these links current when publishing the final entry.
