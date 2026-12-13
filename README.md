@@ -4,6 +4,10 @@ Tavern Offers lets NFT collectors name a price and back it with test GNOT on the
 
 ## Hackathon deployment status
 
+[Open the Tavern market](https://guardians.family/tavern/market) · [Try Foo NFT #1 on Onyx](https://market.guardians.family/?collection=foo721&id=1) · [Watch the English demo and inspect all five receipts](https://guardians.family/tavern/demo)
+
+Browse without a wallet. To trade a supported testnet NFT, connect Adena on Onyx. The Guardians catalog also shows mainnet collection data.
+
 Tavern Offers is live on Onyx. Its Gno.land mainnet deployment is pending as of December 13, 2026. The organizer requires a live mainnet build for judging and prizes. The video and five Foo NFT receipts document the Onyx deployment. [Live Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Organizer’s December 11 update](https://x.com/_gnoland/status/2131425976332730521)
 
 The final GNOT funding round covers builds that pass GPAS and initial screening by December 16 at 01:00 UTC (10:00 KST). After deployment on `gnoland-1` with the original Onyx deployment key, the team must add the verified mainnet Gnoweb URL and full realm or package path to DoraHacks by December 18 at 01:00 UTC (10:00 KST). [Submission checklist](SUBMISSION.md#submission-links-and-release-checklist)

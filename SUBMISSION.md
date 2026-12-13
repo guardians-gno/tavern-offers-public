@@ -28,6 +28,8 @@ Play the 73-second English film, expand the application, approval, listing, fund
 
 **Testnet deployment**
 
+[Open the public market](https://guardians.family/tavern/market) · [Foo NFT #1 trading screen](https://market.guardians.family/?collection=foo721&id=1) · [Wallet-free English demo and receipts](https://guardians.family/tavern/demo) · [Download the five receipts](https://guardians.family/tavern-media/foo-1-receipts.json)
+
 Tavern Offers is deployed on `onyx-1` alongside Tavern Stamps, Foo NFT and Eventix. All four realms passed GPAS and matched their submitted sources at block 1732110. Foo NFT supplies the public sale in this entry. The repository also includes a local Eventix ticket resale and local trading tests for the original Guardians contract. [Live order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipts](evidence/onyx-v2-deployment.json)
 
 **Credits**
