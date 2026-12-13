@@ -1,6 +1,18 @@
 import {candidateRealms} from "./scripts/candidate-network.mjs";
+import {latestTestnetRpc} from "./releases/onyx-network.mjs";
 import {supportsCollection,validItemId,decodeSnapshot} from "./web/trade.mjs";
 export async function rpc(url,path,params={}) {
+  if (url === latestTestnetRpc) {
+    const status = await readRpc(url, "/status", {});
+    if (status.node_info?.network !== "onyx-1" || status.sync_info?.catching_up !== false) {
+      throw Error("The public testnet reader is not serving a synced Onyx node.");
+    }
+    if (path === "/status") return status;
+  }
+  return readRpc(url, path, params);
+}
+
+async function readRpc(url,path,params) {
   const target=new URL(path,url);
   for(const [k,v] of Object.entries(params)) target.searchParams.set(k,v);
   const response=await fetch(target,{signal:AbortSignal.timeout(8000)});

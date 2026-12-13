@@ -46,7 +46,7 @@ export default {
       return new Response(null,{status:result.status,headers:result.headers});
     }
     try {
-      const network=onyxNetwork(env.TAVERN_ONYX_RELEASE);
+      const network=onyxNetwork(env.TAVERN_ONYX_RELEASE,env.TAVERN_LATEST_READER === "1");
       if (review && (url.pathname === "/review" || (url.pathname === "/" && !url.search))) {
         return new Response(saleWalkthrough(url.searchParams.get("step")), {headers:{"Content-Type":"text/html; charset=utf-8"}});
       }

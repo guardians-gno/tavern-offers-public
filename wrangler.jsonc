@@ -29,7 +29,7 @@
       "name": "tavern-offers-market",
       "workers_dev": false,
       "routes": [{"pattern":"market.guardians.family","custom_domain":true}],
-      "vars": {"TAVERN_ONYX_RELEASE":"v2","TAVERN_HISTORY_START_HEIGHT":"1732061"},
+      "vars": {"TAVERN_ONYX_RELEASE":"v2","TAVERN_HISTORY_START_HEIGHT":"1732061","TAVERN_LATEST_READER":"1"},
       "durable_objects": {"bindings":[{"name":"RECEIPT_ARCHIVE","class_name":"ReceiptArchive"}]},
       "migrations": [{"tag":"v1-receipt-archive","new_sqlite_classes":["ReceiptArchive"]}],
       "assets": {"directory":"build/worker-assets","binding":"ASSETS","run_worker_first":true,"html_handling":"none","not_found_handling":"none"}

@@ -13,7 +13,7 @@ export class ReceiptArchive {
         all:(...values)=>sql.exec(statement,...values).toArray()
       })
     };
-    const config=onyxNetwork(env.TAVERN_ONYX_RELEASE);
+    const config=onyxNetwork(env.TAVERN_ONYX_RELEASE,env.TAVERN_LATEST_READER === "1");
     this.archive=candidateHistory(config,historyStart(env.TAVERN_HISTORY_START_HEIGHT),db,
       work=>this.storage.transactionSync(work));
   }
