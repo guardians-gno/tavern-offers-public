@@ -1,0 +1,27 @@
+{
+  "manifestSha256": "83272dcb08dda3dd23b21854743abd0bb200778951709a3823d9d12b2c68996c",
+  "chainId": "gnoland-1",
+  "publicKey": "gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pq0vpyy93js6w56adwgtsqagvt8ek7njrqladc2cf6kk0eahlgfcfvqx5fn5",
+  "gasWanted": "150000000",
+  "fee": "150000ugnot",
+  "maxDeposit": "20000000ugnot",
+  "unsignedSha256": {
+    "stamps": "279ac36dd542a4311d0bb333ae59c0c89766c4cb4fd4d18a24be431d947294ac",
+    "foo721": "6886c46d57aa1afc599596202b92c714e23ce5c31a8f5f88a4d7dad10a73b6d5",
+    "eventix": "285f6920a36be5acd7ab35569a95518767e2036bf143e8893df6e794ae840972",
+    "offers": "7f7c0ccdcbb0f422a5ab81f8845d920a9c0c72fcf26fbb7d0bdecf8a8ebf5505"
+  },
+  "activationBytes": {
+    "eventix": 13077,
+    "foo721": 13036,
+    "tavern_offers": 40968,
+    "tavern_stamps": 12803
+  },
+  "pricing": {
+    "block": "2252397",
+    "gasUnit": "1000",
+    "ugnotPerGasUnit": "1",
+    "ugnotPerStorageByte": "100",
+    "inertSubmissionChargeUgnot": "0"
+  }
+}

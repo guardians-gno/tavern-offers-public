@@ -20,6 +20,8 @@
     "test": "node --test candidate-history.test.mjs collection-wallet.test.mjs wallet-recovery.test.mjs guardian-catalog.test.mjs catalog.test.mjs mainnet-guardians.test.mjs local-history.test.mjs wallet-performance.test.mjs onyx-preflight.test.mjs && ./workspace.sh check && node test-market.mjs && npm run guardians:test && npm run guardians:reset-test && npm run store:test && npm run collections:test",
     "candidate:market": "node scripts/prepare-candidate.mjs --market",
     "candidate:verify-demo": "node scripts/prepare-candidate.mjs --verify-demo",
+    "mainnet:unsigned": "node scripts/prepare-candidate.mjs --unsigned-mainnet",
+    "mainnet:verify-unsigned": "node scripts/unsigned-package.mjs mainnet",
     "candidate:unsigned": "node scripts/prepare-candidate.mjs --unsigned-demo",
     "candidate:verify-unsigned": "node scripts/unsigned-package.mjs demo",
     "candidate:prepare": "node scripts/prepare-candidate.mjs",

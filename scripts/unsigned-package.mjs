@@ -9,6 +9,8 @@ import {deployer, onyx} from "../releases/onyx-v1/network.mjs";
 import {candidateRealms} from "./candidate-network.mjs";
 
 import demoReference from "../releases/onyx-v2/demo-drafts.json" with {type:"json"};
+import mainnetReference from "../releases/mainnet-v2/drafts.json" with {type:"json"};
+import mainnetManifest from "../releases/mainnet-v2/manifest.json" with {type:"json"};
 import measurement from "../releases/onyx-v2/demo-measurement.json" with {type:"json"};
 
 const packages = {
@@ -19,6 +21,7 @@ const packages = {
 async function draftSpec(kind) {
   if (!Object.hasOwn(packages, kind)) throw Error("Expected stamps or offers");
   const reference = JSON.parse(await readFile(new URL(`../releases/onyx-v2/${kind}-draft-reference.json`, import.meta.url)));
+  assert.equal(reference.chainId, onyx.chain);
   return {...packages[kind], reference};
 }
 const tools = join(import.meta.dirname, "../.tools/onyx");
@@ -39,7 +42,7 @@ function verifyDraft(bytes, {realm, name, files, reference}) {
   assert.equal(msg.max_deposit, reference.maxDeposit);
   assert.equal(msg.send, "");
   assert.equal(sha(bytes), reference.unsignedFileSha256, "Unsigned file differs from the reviewed draft");
-  assert.equal(reference.chainId, onyx.chain);
+
 
   const sdkArgs = reference.historicalSignBytesSha256
     ? [reference.chainId, reference.accountNumber, reference.sequence] : ["--validate-only"];
@@ -74,7 +77,7 @@ async function generateDraft(directory, target, spec, manifest) {
   try {
     execFileSync(gnokey, ["add", "bech32", "-home", home, "-pubkey", reference.publicKey, "deployer"]);
     const bytes = execFileSync(gnokey, [
-      "maketx", "addpkg", "-broadcast=false", "-home", home, "-pkgdir", join(directory, realm),
+      "maketx", "addpkg", "-broadcast=false", "-chainid", reference.chainId, "-home", home, "-pkgdir", join(directory, realm),
       "-pkgpath", realm, "-gas-wanted", reference.gasWanted, "-gas-fee", reference.fee,
       "-max-deposit", reference.maxDeposit, deployer
     ]);
@@ -93,21 +96,39 @@ export async function generateUnsignedPackage(directory, kind) {
   console.log(spec.reference.unsignedFileSha256, output);
 }
 
-async function demoSpecs(directory) {
-  assert.equal(demoReference.manifestSha256, measurement.manifestSha256);
-  const manifest = await readManifest(directory, demoReference);
+function verifyMainnetBudget(release, realm) {
+  const {gasUnit, ugnotPerGasUnit, ugnotPerStorageByte} = release.pricing;
+  const unit = BigInt(gasUnit);
+  const fee = (BigInt(release.gasWanted) * BigInt(ugnotPerGasUnit) + unit - 1n) / unit;
+  assert.equal(release.fee, fee + "ugnot", "Mainnet gas quote differs");
+  assert.match(release.maxDeposit, /^[0-9]+ugnot$/);
+  const cap = BigInt(release.maxDeposit.slice(0, -5));
+  const bytes = release.activationBytes[basename(realm)];
+  assert.ok(Number.isSafeInteger(bytes) && bytes > 0, "Missing activation measurement");
+  assert.ok(BigInt(bytes) * BigInt(ugnotPerStorageByte) <= cap, "Mainnet deposit exceeds cap");
+}
+
+async function demoSpecs(directory, target) {
+  assert.ok(["demo", "mainnet"].includes(target));
+  const mainnet = target === "mainnet";
+  const release = mainnet ? mainnetReference : demoReference;
+  assert.equal(release.chainId, mainnet ? "gnoland-1" : onyx.chain);
+  const manifest = await readManifest(directory, release);
+  if (mainnet) assert.deepEqual(manifest, mainnetManifest);
+  else assert.equal(release.manifestSha256, measurement.manifestSha256);
   const specs = ["stamps", "foo721", "eventix", "offers"].map(kind => {
     const realm = candidateRealms[kind === "offers" ? "book" : kind];
+    if (mainnet) verifyMainnetBudget(release, realm);
     const files = Object.keys(manifest.files).filter(path => dirname(path) === realm).map(path => basename(path)).sort();
-    const reference = {...demoReference, unsignedFileSha256:demoReference.unsignedSha256[kind]};
+    const reference = {...release, unsignedFileSha256:release.unsignedSha256[kind]};
     return {filename:kind + ".unsigned.json", realm, name:basename(realm), files, reference};
   });
   assert.deepEqual(specs.map(spec => spec.realm), manifest.packages);
   return {manifest, specs};
 }
 
-export async function generateDemoDrafts(directory) {
-  const {manifest, specs} = await demoSpecs(directory);
+export async function generateDemoDrafts(directory, network = "demo") {
+  const {manifest, specs} = await demoSpecs(directory, network);
   const staging = await mkdtemp(join(directory, ".unsigned-"));
   const target = join(directory, "unsigned");
   try {
@@ -121,8 +142,8 @@ export async function generateDemoDrafts(directory) {
   for (const spec of specs) console.log(spec.reference.unsignedFileSha256, join(target, spec.filename));
 }
 
-async function verifyDemoDrafts(directory) {
-  const {manifest, specs} = await demoSpecs(directory);
+async function verifyDemoDrafts(directory, network) {
+  const {manifest, specs} = await demoSpecs(directory, network);
   const target = join(directory, "unsigned");
   assert.deepEqual((await readdir(target)).sort(), specs.map(spec => spec.filename).sort());
   for (const spec of specs) {
@@ -140,6 +161,6 @@ export async function verifyUnsignedFile(kind, path) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (process.argv.length !== 4) throw Error("Expected package name and unsigned file path");
-  if (process.argv[2] === "demo") await verifyDemoDrafts(process.argv[3]);
+  if (["demo", "mainnet"].includes(process.argv[2])) await verifyDemoDrafts(process.argv[3], process.argv[2]);
   else await verifyUnsignedFile(process.argv[2], process.argv[3]);
 }

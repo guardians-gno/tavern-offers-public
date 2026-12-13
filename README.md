@@ -8,6 +8,17 @@ Tavern Offers is live on Onyx. Its Gno.land mainnet deployment is pending as of 
 
 The final GNOT funding round covers builds that pass GPAS and initial screening by December 16 at 01:00 UTC (10:00 KST). After deployment on `gnoland-1` with the original Onyx deployment key, the team must add the verified mainnet Gnoweb URL and full realm or package path to DoraHacks by December 18 at 01:00 UTC (10:00 KST). [Submission checklist](SUBMISSION.md#submission-links-and-release-checklist)
 
+### Generate the unsigned mainnet files
+
+With Node.js 22.13 or later and Go 1.25.14, run the following from the repository root. The setup step installs the pinned SDK shared by Onyx and mainnet v1.8.1. Draft generation uses the deployer’s public key in a temporary keyring.
+
+```sh
+npm run setup:gno -- --onyx
+npm run mainnet:unsigned
+```
+
+The command prints a new directory under `build/mainnet-v2-*`. Pass that directory to `npm run mainnet:verify-unsigned -- <directory>` to check all four files. The release manifest targets `gnoland-1` and the original Guardians realm. The unsigned SDK transaction body omits the chain ID. Stamps, Foo NFT and Eventix therefore have the same draft hashes as their Onyx counterparts. The Offers hash changes with its Guardians import. The four drafts each specify a 0.15 GNOT fee and a 20 GNOT storage deposit cap. [Mainnet paths and source hashes](releases/mainnet-v2/manifest.json) · [Unsigned file hashes, limits and pricing block](releases/mainnet-v2/drafts.json)
+
 ## From Guardians to Tavern
 
 We built Guardians, a collection of 3,333 pixel-art profile pictures on Gno.land mainnet. During the October mint, we reported that Guardians had the most holders of any NFT collection on Gno.land. On December 10 it still ranked first on GnoScan, with 318 holder addresses across a field of 21 indexed collections. Guardians was also the only collection in that snapshot with more than 3,000 tokens issued. [October mint update](https://x.com/_GuardiansNFT/status/2112019438774145115) · [December holder and supply counts](evidence/guardians-mainnet-holders-2026-12-10.json)

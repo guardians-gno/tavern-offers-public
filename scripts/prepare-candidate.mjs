@@ -4,13 +4,15 @@ import {createHash} from "node:crypto";
 import {cp, mkdir, mkdtemp, readFile, readdir, rm, writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {dirname, join, resolve} from "node:path";
-import {candidateRealms as realms, demoWallets} from "./candidate-network.mjs";
+import {candidateRealms as onyxRealms, demoWallets} from "./candidate-network.mjs";
 import {onyx} from "../releases/onyx-v1/network.mjs";
+
+import mainnetManifest from "../releases/mainnet-v2/manifest.json" with {type:"json"};
 
 const unsignedFlag = process.argv.slice(2).find(arg => arg.startsWith("--unsigned-"));
 const unsignedKind = unsignedFlag?.slice("--unsigned-".length);
-if (unsignedFlag && (process.argv.length !== 3 || !["stamps", "offers", "demo"].includes(unsignedKind))) {
-  throw Error("Choose --unsigned-demo for the candidate, or --unsigned-stamps / --unsigned-offers for the historical drafts.");
+if (unsignedFlag && (process.argv.length !== 3 || !["stamps", "offers", "demo", "mainnet"].includes(unsignedKind))) {
+  throw Error("Choose --unsigned-mainnet, --unsigned-demo, --unsigned-stamps or --unsigned-offers.");
 }
 const root = resolve(import.meta.dirname, "..");
 const archive = join(root, "releases/onyx-v1");
@@ -18,6 +20,9 @@ const previous = JSON.parse(await readFile(join(archive, "manifest.json"), "utf8
 // The two hash-pinned historical drafts remain reproducible via their explicit commands.
 const historicalDraft = unsignedKind === "stamps" || unsignedKind === "offers";
 const partners = !historicalDraft;
+const mainnet = unsignedKind === "mainnet";
+const chain = mainnet ? mainnetManifest.targetChain : onyx.chain;
+const realms = mainnet ? {...onyxRealms, guardians: mainnetManifest.dependencies.guardians} : onyxRealms;
 const packages = [["realms/stamps", realms.stamps],
   ...(partners ? [["integrations/onyx-demo/foo721", realms.foo721], ["integrations/onyx-demo/eventix", realms.eventix]] : []),
   ["realms/offerbook", realms.book]];
@@ -32,15 +37,20 @@ try {
   await cp(join(gnoRoot, "examples/gno.land/p"), join(work, "gno.land/p"), {recursive:true});
   await writeFile(join(work, "gnowork.toml"), "");
 
-  // Compile against the exact pilot dependency, without packaging it for republication.
-  const guardianDir = join(archive, realms.guardians);
-  const dependencyFiles = Object.keys(previous.files).filter(path=>path.startsWith(realms.guardians+"/")).sort();
-  assert.deepEqual((await readdir(guardianDir)).map(name=>realms.guardians+"/"+name).sort(), dependencyFiles);
-  await mkdir(join(work, realms.guardians), {recursive:true});
-  for (const path of dependencyFiles) {
-    const bytes = await readFile(join(archive,path));
-    assert.equal(sha(bytes), previous.files[path], "Archived dependency differs at "+path);
-    await writeFile(join(work,path), bytes);
+  const guardianDir = mainnet ? join(root, "releases/guardians-mainnet") : join(archive, realms.guardians);
+  const guardianTarget = join(work, realms.guardians);
+  if (mainnet) {
+    await cp(guardianDir, guardianTarget, {recursive:true});
+    assert.ok((await readFile(join(guardianTarget, "gnomod.toml"), "utf8")).split("\n").includes('module = "' + realms.guardians + '"'));
+  } else {
+    const dependencyFiles = Object.keys(previous.files).filter(path=>path.startsWith(realms.guardians+"/")).sort();
+    assert.deepEqual((await readdir(guardianDir)).map(name=>realms.guardians+"/"+name).sort(), dependencyFiles);
+    await mkdir(guardianTarget, {recursive:true});
+    for (const path of dependencyFiles) {
+      const bytes = await readFile(join(archive,path));
+      assert.equal(sha(bytes), previous.files[path], "Archived dependency differs at "+path);
+      await writeFile(join(work,path), bytes);
+    }
   }
 
   const imports = new Map([
@@ -75,14 +85,15 @@ try {
 
   const build = join(root, "build");
   await mkdir(build, {recursive:true});
-  const out = await mkdtemp(join(build,"onyx-v2-"));
+  const out = await mkdtemp(join(build,mainnet ? "mainnet-v2-" : "onyx-v2-"));
   try {
     for (const path of Object.keys(files)) {
       await mkdir(dirname(join(out,path)), {recursive:true});
       await cp(join(work,path),join(out,path));
     }
-    const manifest = {status:"local-candidate",targetChain:onyx.chain,dependencies:{guardians:realms.guardians},
+    const manifest = {status:"local-candidate",targetChain:chain,dependencies:{guardians:realms.guardians},
       packages:packages.map(([,realm]) => realm), ...(partners ? {wallets:demoWallets} : {}), files};
+    if (mainnet) assert.deepEqual(manifest, mainnetManifest, "Mainnet build differs from the reviewed sources");
     await writeFile(join(out,"manifest.json"), JSON.stringify(manifest,null,2)+"\n");
   } catch(error) {
     await rm(out,{recursive:true,force:true});
@@ -93,9 +104,9 @@ try {
     const {verifyDemo} = await import("./verify-demo.mjs");
     await verifyDemo(out);
   }
-  if (unsignedKind === "demo") {
+  if (unsignedKind === "demo" || mainnet) {
     const {generateDemoDrafts} = await import("./unsigned-package.mjs");
-    await generateDemoDrafts(out);
+    await generateDemoDrafts(out, mainnet ? "mainnet" : "demo");
   }
   if (historicalDraft) {
     const {generateUnsignedPackage} = await import("./unsigned-package.mjs");

@@ -1,0 +1,30 @@
+{
+  "status": "local-candidate",
+  "targetChain": "gnoland-1",
+  "dependencies": {
+    "guardians": "gno.land/r/g1nmqhha0ua730vejxqhrelldm4pga5j5ptle5ea/guardians"
+  },
+  "packages": [
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers"
+  ],
+  "wallets": {
+    "sampleOwner": "g1xw88mdn6yhze4kn8qa6vppjzchmd0n873fmvsv",
+    "reviewer": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd"
+  },
+  "files": {
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps/gnomod.toml": "1df2f978ef2f2d6fdb2995e7595f9cb5f1340b05211f63bf983effd39e47579c",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps/stamps.gno": "7511b1d2b068750c857e06721c31b5c5c47951e7094b6a9e9f5e153543b635f7",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721/foo721.gno": "70953ec2e41d9a42f7177d7fc152dd316938956afe3f0288b3ae25d798961742",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721/gnomod.toml": "0af88a69ba53d340fb20b927614dfa6508864e93ad02c0cdb46b6bd539ebd414",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix/eventix.gno": "9110b4010bfb779d67b3756bdb6f195c0a79b07ace7886424803726cb484dcfe",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix/gnomod.toml": "7854e6acb686203a3c92a5159823f7ad1d6e4d7b1e6e9d32a0a227b0308dbd52",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix/resale.gno": "1a968146299fa1d12ac46e4c7adf9acea02c561ab90936a73304978c9f47686c",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers/book.gno": "642f0364fb74b8176c455a6eb37025f1c8fb789cc433c332e80df1f135ec4027",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers/collections.gno": "57a0b9a4078f6e6b255b7852fd5d4479cd910ab99d2935f15ae034739098a522",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers/gnomod.toml": "6f454e32229c543658f9aa460e1fbb17e9edc9542747cef7c439997ed017ca61",
+    "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers/applications.gno": "cce5f8b598722abb8b8e182046c8e18b0c420b3f344060f07aadb780b98465ed"
+  }
+}
