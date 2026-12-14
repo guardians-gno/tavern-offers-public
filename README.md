@@ -8,9 +8,9 @@ Tavern Offers lets NFT collectors name a price and back it with test GNOT on the
 
 Browse without a wallet. To trade a supported testnet NFT, connect Adena on Onyx. The Guardians catalog also shows mainnet collection data.
 
-Tavern Offers is live on Onyx. Its Gno.land mainnet deployment is pending as of December 13, 2026. The organizer requires a live mainnet build for judging and prizes. The video and five Foo NFT receipts document the Onyx deployment. [Live Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Organizer’s December 11 update](https://x.com/_gnoland/status/2131425976332730521)
+Four Tavern deployments were confirmed on Gno.land mainnet (`gnoland-1`). Tavern Stamps, Foo NFT and Eventix are active. Tavern Offers was submitted at block 2260667 and is awaiting activation. [Four verified deployment receipts](evidence/mainnet-v2-deployment.json) · [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
 
-The final GNOT funding round covers builds that pass GPAS and initial screening by December 16 at 01:00 UTC (10:00 KST). After deployment on `gnoland-1` with the original Onyx deployment key, the team must add the verified mainnet Gnoweb URL and full realm or package path to DoraHacks by December 18 at 01:00 UTC (10:00 KST). [Submission checklist](SUBMISSION.md#submission-links-and-release-checklist)
+The public market and the five-receipt Foo NFT sale run on Onyx with test GNOT. The hackathon entry lists the mainnet Gnoweb URL and full realm path. [Tavern Offers on DoraHacks](https://dorahacks.io/build/54342) · [Onyx demo and receipts](https://guardians.family/tavern/demo)
 
 ### Generate the unsigned mainnet files
 

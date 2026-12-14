@@ -2,6 +2,10 @@
 
 ## Final entry
 
+**Mainnet deployment link** · [Tavern Offers on Gnoweb](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
+
+**Mainnet realm or package path** · `gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers`
+
 **Project name**
 
 Tavern Offers
@@ -12,7 +16,7 @@ A marketplace on the Onyx testnet where collectors back NFT offers with GNOT. Se
 
 **Project description**
 
-Tavern Offers is live on the Onyx testnet. As of December 13, 2026, the Tavern mainnet deployment required for final judging is pending.
+Four Tavern deployments were confirmed on Gno.land mainnet (`gnoland-1`). Tavern Stamps, Foo NFT and Eventix are active. Tavern Offers was submitted at block 2260667 and is awaiting activation. The public market and five-step sale demonstration use Onyx test GNOT. [Four verified deployment receipts](evidence/mainnet-v2-deployment.json) · [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
 
 We are the team behind Guardians, a pixel-art profile-picture collection on Gno.land mainnet. We reported Guardians as the network’s #1 NFT collection by holder count during its October mint. On December 10 it still led all 21 collections indexed by GnoScan, with 318 holder addresses and 3,333 NFTs issued. It was the only indexed collection to pass 3,000 tokens. With Tavern, we want other Gno.land communities to have a market for their NFTs after mint day. Collectors can make funded offers, creators can receive royalties and anyone can verify a sale. [October mint update](https://x.com/_GuardiansNFT/status/2112019438774145115) · [GnoScan mainnet collection data](https://api.onbloc.xyz/v1/nft-collections?page=1&limit=100)
 
@@ -60,16 +64,11 @@ Run `npm ci` and `npm run review:preview` from the checkout, then open the [Foo 
 
 ## Submission links and release checklist
 
-- [ ] **Release the source for initial screening.** Publish only the reviewed submission branch to its own public GitHub repository after authorization. Check the public revision in CI and open the README while signed out.
-- [x] **Provide the demo video.** The judge link played the revised English film to the end in a signed-out browser on December 11. Use that playback URL in the video field and label the sale as an Onyx demonstration. [Demo video source](evidence/Tavern-Offers-Onyx-Foo-NFT-bf4745c.mp4)
-- [ ] **Enter the final screening round.** Confirm the team and enter the BUIDL with the public source, video and live Onyx realm. To qualify for the last GNOT allocation, the build must pass GPAS and initial screening by **December 16, 2026 at 01:00 UTC (10:00 KST)**. Distribution to qualifying deployment wallets is due by **13:00 UTC (22:00 KST)** that day. [Onyx order book](https://onyx.testnets.gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Competition entry](https://dorahacks.io/hackathon/gnome-tavern/build)
-- [ ] **Verify the mainnet deployment.** Use the same key that deployed Tavern on Onyx. Before signing, check the mainnet dependencies, wallet balance, fees and storage deposit on `gnoland-1`. After activation, open the Tavern order book on mainnet Gnoweb and record its full package path and confirmed deployment transaction. [Mainnet RPC](https://rpc.gno.land/) · [Organizer’s December 11 update](https://x.com/_gnoland/status/2131425976332730521)
-- [ ] **Complete the DoraHacks entry.** In **My BUIDLs → Tavern Offers → Edit → Details**, place the two fields below at the top using the verified mainnet values. Update the deployment status in the description and README. Convert repository-relative evidence links to public links pinned to the release commit. From a signed-out browser, check the source, video, mainnet realm and five Onyx receipts. Save the entry by **December 18, 2026 at 01:00 UTC (10:00 KST)** and retain the event BUIDL URL.
-
-| Field at the top of Details | Value to enter after activation |
-| --- | --- |
-| Mainnet deployment link | The public Gnoweb URL that opens the deployed Tavern Offers realm on mainnet |
-| Mainnet realm or package path | The full package path returned by the verified mainnet deployment |
+- [x] Publish the reviewed source and verify the public build in GitHub Actions. [Public repository](https://github.com/guardians-gno/tavern-offers-public) · [CI runs](https://github.com/guardians-gno/tavern-offers-public/actions)
+- [x] Provide a wallet-free English demo. The 73-second video, transcript and five Onyx receipts are available on the [public review page](https://guardians.family/tavern/demo).
+- [x] Submit the build for initial screening and add the mainnet deployment link and full realm path at the top of Details. The organizer controls the screening decision. [Tavern Offers on DoraHacks](https://dorahacks.io/build/54342)
+- [x] Submit all four mainnet deployments with the same key used for Onyx. [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
+- [ ] Verify Tavern Offers activation and source hashes alongside the three active dependencies.
 
 ### Judging criteria reference
 
@@ -78,10 +77,10 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 | Criterion | Evidence or remaining action |
 | --- | --- |
 | Independent name and branding | Review the UI, repository title, README, video and entry together. Use Tavern Offers and describe Gno.land as the deployment network. |
-| Public GitHub repository with real Gno code | Use the public snapshot repository URL in the entry once available. Verify the final revision in CI and confirm signed-out access. |
+| Public GitHub repository with real Gno code | [Public repository](https://github.com/guardians-gno/tavern-offers-public) · [CI runs](https://github.com/guardians-gno/tavern-offers-public/actions) |
 | GPAS compilation and pending reviews | Use `review:onyx` for the three v1 pilot paths and `preflight:onyx` for the four deployed v2 paths. A missing verdict, unavailable page or pending package requires another check. |
 | Live testnet deployment and working link | Open the v2 order book and the five Foo NFT #1 receipts above. The README also links each realm and deployment transaction. |
-| Mainnet deployment for final judging and prizes | Pending. Verify the live Tavern realm, then enter its Gnoweb URL and full path at the top of DoraHacks Details. |
+| Mainnet deployment for final judging and prizes | Four Tavern deployments were confirmed on Gno.land mainnet (`gnoland-1`). Tavern Stamps, Foo NFT and Eventix are active. Tavern Offers was submitted at block 2260667 and is awaiting activation. |
 | README matches the code | Compare release scope, supported collections, fee behavior, catalog coverage, history window and wallet instructions with the running product. |
 | State-changing calls check the caller | Review each new entry point. Signed tests exercise caller restrictions on cancellation, preparation and withdrawal. Stamps claims mint to the caller. Transfers check the sender. |
 | GNOT handling | Check exact denomination and amount, refund and royalty settlement, payment rejection on free calls, stale orders and escrow balances. Run the native and signed tests. |
