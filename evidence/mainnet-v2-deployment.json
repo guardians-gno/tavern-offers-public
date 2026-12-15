@@ -1,7 +1,7 @@
 {
   "chain": "gnoland-1",
-  "verifiedAtBlock": 2268686,
-  "verifiedAtUTC": "2026-12-14T01:54:07.051348773Z",
+  "verifiedAtBlock": 2293351,
+  "verifiedAtUTC": "2026-12-15T01:59:41.822553452Z",
   "deployer": "g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd",
   "manifestSha256": "83272dcb08dda3dd23b21854743abd0bb200778951709a3823d9d12b2c68996c",
   "packages": [
@@ -13,7 +13,8 @@
       "receiptURL": "https://rpc.gno.land/tx?hash=0xc60376b9fb7411bac44383602e86c1016a35c7d5be022c368b085da52332318f",
       "verifiedSourceFiles": 2,
       "gnoweb": "https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps",
-      "gpasURL": "https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_stamps"
+      "gpas": "passed",
+      "gpasURL": "https://gpas.gno.land/?path=gno.land%2Fr%2Fg1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd%2Ftavern_v2%2Ftavern_stamps"
     },
     {
       "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
@@ -23,7 +24,8 @@
       "receiptURL": "https://rpc.gno.land/tx?hash=0x6e983d97fd971688d91e7b7f9161247a92903be1fb388769c202703f39bf7ef3",
       "verifiedSourceFiles": 2,
       "gnoweb": "https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721",
-      "gpasURL": "https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/foo721"
+      "gpas": "passed",
+      "gpasURL": "https://gpas.gno.land/?path=gno.land%2Fr%2Fg1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd%2Ftavern_v2%2Ffoo721"
     },
     {
       "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix",
@@ -33,15 +35,19 @@
       "receiptURL": "https://rpc.gno.land/tx?hash=0x539f83faafa6afe44ece4b058df26340eb076604a4185a812d549567874d6464",
       "verifiedSourceFiles": 3,
       "gnoweb": "https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix",
-      "gpasURL": "https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/eventix"
+      "gpas": "passed",
+      "gpasURL": "https://gpas.gno.land/?path=gno.land%2Fr%2Fg1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd%2Ftavern_v2%2Feventix"
     },
     {
       "realm": "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
-      "status": "inert",
+      "status": "live",
       "submissionHeight": 2260667,
       "submissionHash": "ae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33",
       "receiptURL": "https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33",
-      "gpasURL": "https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers"
+      "verifiedSourceFiles": 4,
+      "gnoweb": "https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers",
+      "gpas": "passed",
+      "gpasURL": "https://gpas.gno.land/?path=gno.land%2Fr%2Fg1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd%2Ftavern_v2%2Ftavern_offers"
     }
   ]
 }

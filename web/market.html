@@ -7,15 +7,13 @@
 <main class="shell"><section class="hero" aria-labelledby="market-title">
   <img class="hero-art" src="/keepers.webp" alt="Three Guardians gathered around a glowing stone">
   <div class="hero-copy">
-    <h1 id="market-title">TAVERN<br><span>MARKET</span></h1>
+    <h1 id="market-title">Tavern <span>Market</span></h1>
     <p class="hero-deck">Browse the collection and inspect funded offers.</p>
     <div class="hero-actions">
       <a id="explore-catalog" class="button primary" href="#catalog">Explore NFTs</a>
       <a id="candidate-market" href="http://127.0.0.1:5318/" class="button" hidden>Local v2 market</a>
       <a id="explore-stamps" class="button" hidden>Try Tavern Stamps</a>
     </div>
-    <a id="foo-sale" class="receipt-link" hidden>Follow the Foo NFT #1 sale →</a>
-    <a id="first-sale" class="receipt-link" hidden>View the 0.01 test GNOT sale receipt →</a>
   </div>
 </section>
 <section id="catalog"><div class="headline"><div><h2>Explore NFTs</h2><p class="hint"><span id="catalog-networks">Guardians on mainnet · Tavern Stamps on Onyx testnet</span></p></div><button id="refresh">Refresh</button></div><div class="bar"><div class="tabs" aria-label="Collection"><button data-collection="" aria-pressed="true">All</button><button data-collection="guardians" aria-pressed="false">Guardians</button><button data-collection="foo721" aria-pressed="false" hidden>Foo NFT</button><button data-collection="eventix" aria-pressed="false" hidden>Eventix Tickets</button><button data-collection="stamps" aria-pressed="false">Tavern Stamps</button></div><div class="tools"><input type="search" aria-label="Search by NFT name or token ID" placeholder="Name or #ID" id="search"><select id="status" aria-label="Listing status"><option value="">All statuses</option><option value="listed">Buy now</option><option value="bid">Has offers</option></select></div></div>
@@ -26,12 +24,14 @@
     <button data-guardian-view="collectors" aria-pressed="false" hidden>Collector listings</button>
     <button data-guardian-view="mine" aria-pressed="false">My Guardians</button>
   </div>
+  <div class="watch-tools">
   <label class="watch-filter"><input id="watch-only" type="checkbox">Watchlist only <span id="watch-count">(0)</span></label>
   <label class="watch-filter"><input id="target-only" type="checkbox">At or below target</label>
   <details class="watch-transfer">
     <summary>Transfer watchlist</summary>
     <div class="tools"><button type="button" id="watch-export">Export JSON</button><button type="button" id="watch-import">Import JSON</button></div>
   </details>
+  </div>
   <dialog id="watch-import-review" aria-labelledby="watch-import-title">
     <h2 id="watch-import-title">Import watchlist</h2>
     <label class="watch-file-picker"><span>Choose JSON file</span><input id="watch-file" type="file" accept=".json,application/json" aria-describedby="watch-filename"></label>
@@ -58,7 +58,7 @@
   </form>
   <p class="hint" id="guardian-wallet-note" role="status"></p>
 </div>
-<details class="market-filters" open><summary>Price, rarity and traits</summary>
+<details class="market-filters"><summary>Price, rarity and traits</summary>
 <div class="filter-grid">
 <label>Price basis<select id="basis"><option value="ask">Asking price</option><option value="bid">Highest offer</option><option value="last">Last indexed sale</option></select></label>
 <label>Min GNOT<input id="min" inputmode="decimal" placeholder="0"></label><label>Max GNOT<input id="max" inputmode="decimal" placeholder="Any"></label>
@@ -107,4 +107,7 @@
 <div id="wallet-tools" class="filter-grid" hidden>
   <label>Local test wallet<select id="wallet-role"><option value="seller">Seller</option><option value="buyer">Buyer</option></select></label>
   <label>Active offers<select id="wallet-side"><option value="received">Received</option><option value="sent">Sent</option></select></label>
-</div><p class="hint" role="status" id="inventory-note"></p><div id="lookup-links" class="tools" hidden></div><div id="results" aria-live="polite"></div><button type="button" id="load-more" hidden>Load more NFTs</button></section><section class="analytics" id="guardian-analytics" hidden></section><section class="analytics" id="market-analytics"></section></main><footer class="shell">Tavern Offers · <a href="https://gno.land/">Built on Gno.land</a></footer><script type="module" src="/market.mjs"></script></body></html>
+</div><p class="hint" role="status" id="inventory-note"></p><div id="lookup-links" class="tools" hidden></div><div id="results" aria-live="polite"></div><button type="button" id="load-more" hidden>Load more NFTs</button></section><section class="analytics" id="guardian-analytics" hidden></section><section class="analytics" id="market-analytics"></section></main><footer class="shell">
+    <a id="foo-sale" class="receipt-link" hidden>Follow the Foo NFT #1 sale →</a>
+    <a id="first-sale" class="receipt-link" hidden>View the 0.01 test GNOT sale receipt →</a>
+  Tavern Offers · <a href="https://gno.land/">Built on Gno.land</a></footer><script type="module" src="/market.mjs"></script></body></html>

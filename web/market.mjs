@@ -345,8 +345,6 @@ readData('/config').then(async c=>{
   }
   if(mixed){
     scope=scope || 'guardians';
-    if (scope==='guardians' && matchMedia('(max-width:640px)').matches)
-      document.querySelector('.market-filters').open=false;
     for(const button of document.querySelectorAll('[data-collection]')){
       button.hidden=!button.dataset.collection || Object.hasOwn(partnerRealms,button.dataset.collection);
       button.setAttribute('aria-pressed',String(button.dataset.collection===scope));
@@ -367,9 +365,10 @@ readData('/config').then(async c=>{
       $("foo-sale").href=c.reviewWalkthrough ? "/review" : "/collections/history?"+new URLSearchParams({path:c.realms.foo721});
       $("foo-sale").hidden=false;
       $("network").textContent="Guardians · Mainnet / Tavern · Onyx v2";
+      document.querySelector(".hero-deck").textContent="Explore 3,333 Guardians or try a funded offer with Onyx test GNOT.";
       $("catalog-networks").textContent="Guardians on mainnet · Stamps and approved collections on Onyx v2";
       $("explore-stamps").href=itemPath("stamps","1");
-      $("explore-stamps").textContent="Open Onyx v2 Stamps #1";
+      $("explore-stamps").textContent="Open Stamps #1";
       $("explore-stamps").hidden=false;
       $("first-sale").href=firstOnyxSalePath;
       $("first-sale").textContent="View the Onyx v1 sale receipt →";

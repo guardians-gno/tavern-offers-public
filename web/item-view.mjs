@@ -1,7 +1,13 @@
 import {collections, collectionNames, partnerRealms, display, maxAmount} from './trade.mjs';
 export function art(collection,id,mainnet) {
   if(Object.hasOwn(partnerRealms,collection) && /^(0|[1-9]\d{0,8})$/.test(id))
-    return '<div class="art placeholder">'+collectionNames[collection]+' #'+id+'</div>';
+    return `<div class="art token-preview ${collection}">
+      <div class="token-ticket">
+        <div class="token-name">${collectionNames[collection]}</div>
+        <strong>#${id}</strong>
+        <span>GRC-721 · Token ID</span>
+      </div>
+    </div>`;
   // Only registry collection keys and validated numeric token IDs reach this renderer.
   if (!Object.hasOwn(collections,collection) || !/^[1-9]\d{0,8}$/.test(id)) return '';
   if (collection==='guardians' && mainnet) {

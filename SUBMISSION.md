@@ -12,11 +12,11 @@ Tavern Offers
 
 **Short description**
 
-A marketplace on the Onyx testnet where collectors back NFT offers with GNOT. Sellers accept in Adena, and anyone can follow the payment and NFT transfer from the receipt.
+A Gno.land NFT marketplace where buyers fund offers in GNOT. Sellers accept in Adena, and anyone can verify the payment and NFT transfer in one receipt.
 
 **Project description**
 
-Four Tavern deployments were confirmed on Gno.land mainnet (`gnoland-1`). Tavern Stamps, Foo NFT and Eventix are active. Tavern Offers was submitted at block 2260667 and is awaiting activation. The public market and five-step sale demonstration use Onyx test GNOT. [Four verified deployment receipts](evidence/mainnet-v2-deployment.json) · [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
+Tavern Offers, Tavern Stamps, Foo NFT and Eventix are live on Gno.land mainnet (`gnoland-1`). All four passed GPAS. On December 15, 2026, we verified all 11 source and module files against the [release manifest](releases/mainnet-v2/manifest.json) at block 2,293,351. For module files, the comparison excludes chain-added deployment metadata and normalizes quote style. The public market and five-step sale demonstration use Onyx test GNOT. [Four verified deployment receipts](evidence/mainnet-v2-deployment.json) · [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
 
 We are the team behind Guardians, a pixel-art profile-picture collection on Gno.land mainnet. We reported Guardians as the network’s #1 NFT collection by holder count during its October mint. On December 10 it still led all 21 collections indexed by GnoScan, with 318 holder addresses and 3,333 NFTs issued. It was the only indexed collection to pass 3,000 tokens. With Tavern, we want other Gno.land communities to have a market for their NFTs after mint day. Collectors can make funded offers, creators can receive royalties and anyone can verify a sale. [October mint update](https://x.com/_GuardiansNFT/status/2112019438774145115) · [GnoScan mainnet collection data](https://api.onbloc.xyz/v1/nft-collections?page=1&limit=100)
 
@@ -68,7 +68,7 @@ Run `npm ci` and `npm run review:preview` from the checkout, then open the [Foo 
 - [x] Provide a wallet-free English demo. The 73-second video, transcript and five Onyx receipts are available on the [public review page](https://guardians.family/tavern/demo).
 - [x] Submit the build for initial screening and add the mainnet deployment link and full realm path at the top of Details. The organizer controls the screening decision. [Tavern Offers on DoraHacks](https://dorahacks.io/build/54342)
 - [x] Submit all four mainnet deployments with the same key used for Onyx. [Mainnet order book](https://gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers) · [Deployment receipt](https://rpc.gno.land/tx?hash=0xae6a9413d7c62e4f5697b6781430ac8335625afcdd1992bae9d23b4b0a1fcd33) · [GPAS status](https://gpas.gno.land/?path=gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v2/tavern_offers)
-- [ ] Verify Tavern Offers activation and source hashes alongside the three active dependencies.
+- [x] Verify all four live realms and 11 files at mainnet block 2,293,351. [Verification record](evidence/mainnet-v2-deployment.json)
 
 ### Judging criteria reference
 
@@ -80,7 +80,7 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 | Public GitHub repository with real Gno code | [Public repository](https://github.com/guardians-gno/tavern-offers-public) · [CI runs](https://github.com/guardians-gno/tavern-offers-public/actions) |
 | GPAS compilation and pending reviews | Use `review:onyx` for the three v1 pilot paths and `preflight:onyx` for the four deployed v2 paths. A missing verdict, unavailable page or pending package requires another check. |
 | Live testnet deployment and working link | Open the v2 order book and the five Foo NFT #1 receipts above. The README also links each realm and deployment transaction. |
-| Mainnet deployment for final judging and prizes | Four Tavern deployments were confirmed on Gno.land mainnet (`gnoland-1`). Tavern Stamps, Foo NFT and Eventix are active. Tavern Offers was submitted at block 2260667 and is awaiting activation. |
+| Mainnet deployment for final judging and prizes | Tavern Offers, Tavern Stamps, Foo NFT and Eventix are live on Gno.land mainnet (`gnoland-1`). All four passed GPAS. On December 15, 2026, we verified all 11 source and module files against the [release manifest](releases/mainnet-v2/manifest.json) at block 2,293,351. For module files, the comparison excludes chain-added deployment metadata and normalizes quote style. |
 | README matches the code | Compare release scope, supported collections, fee behavior, catalog coverage, history window and wallet instructions with the running product. |
 | State-changing calls check the caller | Review each new entry point. Signed tests exercise caller restrictions on cancellation, preparation and withdrawal. Stamps claims mint to the caller. Transfers check the sender. |
 | GNOT handling | Check exact denomination and amount, refund and royalty settlement, payment rejection on free calls, stale orders and escrow balances. Run the native and signed tests. |
@@ -91,7 +91,7 @@ Submission closes December 18, 2026 at 01:00 UTC (10:00 KST). The organizer scor
 | People would use or share it | Demonstrate copying an NFT widget from a collection site and opening the order in checkout. Public user adoption has yet to be demonstrated. |
 | Originality or strong use of Gno.land | Show how two NFT realms with different royalty policies share a funded order book and atomic NFT settlement. |
 | README describes purpose, usage and deployment | Follow the instructions from a clean clone, then open the deployment and sale receipt. Check the repository and video links when making them available to judges. |
-| Working demo video showing the live product | The English 1:13 film follows five Onyx receipts and the final owner on release `bf4745c`. Run the local reviewer edition and open the sale walkthrough for the film, five receipts and live owner lookup. [Preview instructions](README.md#see-the-foo-nft-1-sale) Signed-out playback of all 1,747 frames at normal speed was verified on December 11, 2026. |
+| Working demo video showing the live product | The [73-second English demo](https://guardians.family/tavern/demo) shows the updated market, five Onyx transactions and the buyer of Foo NFT #1. Read the eight-scene transcript or download the receipts without a wallet. The [reviewer edition](README.md#see-the-foo-nft-1-sale) also checks the current owner on Onyx. |
 
 ## Repeat the checks
 
